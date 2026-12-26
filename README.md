@@ -1,12 +1,13 @@
 # burkardt-fortran
 
-An unofficial, unchanged copy of a part of John Burkardt's Fortran 90 codes:
-the part whose files all say they are under the MIT license. It is kept as
-a fixed set of real programs to translate, build and run. Nothing here is
+An unofficial copy of a part of John Burkardt's Fortran 90 codes: the part
+whose files all say they are under the MIT license, as published, with the
+corrections of faults that *Corrections* below names. It is kept as a fixed
+set of real programs to translate, build and run. Nothing here is
 this organization's own work but the few files named under *What was added*.
 
 This copy is not made, reviewed or endorsed by the author of the codes or by
-the maintainer of the archive it is taken from.
+the maintainer of the archive and of the corrections it is taken from.
 
 ## Where it is from
 
@@ -15,8 +16,10 @@ the maintainer of the archive it is taken from.
 - **The copy is taken from an archive of that site**,
   <https://github.com/Beliavsky/Burkardt-Fortran-90-codes>, at the commit
   the file `SOURCE` names. The site may have changed since.
-- **Every file is as it is there, byte for byte.** `MANIFEST.tsv` has each
-  file's size and SHA-256, to check it by.
+- **Every file is as it is there, byte for byte**, but the 30 that carry a
+  correction. `MANIFEST.tsv` has each file's size and SHA-256, to check it
+  by, and says which are which.
+- **The tag `as-published`** is the copy with no correction applied.
 
 ## What is kept
 
@@ -54,12 +57,22 @@ only sign of where it came from.
 
 Pictures are left out, and listed in `SELECTION.tsv` beside their directory.
 
-## Known faults in the codes
+## Corrections
 
-The codes are kept as published, faults included. Corrections found by
-running the test programs with run-time checks are collected, one commit
-each, at <https://github.com/Beliavsky/Burkardt-Fortran-90-codes-changes>.
-None of them is applied at the tag `as-published`.
+Corrections of faults found by running the test programs with run-time
+checks are collected, one commit each, at
+<https://github.com/Beliavsky/Burkardt-Fortran-90-codes-changes>. That
+repository offers each correction under the license of the file it changes.
+
+- **Those that change a file kept here are applied**, each as a commit of
+  its own after the tag `as-published`, named for the commit it comes from:
+  20 corrections, 30 files. `CORRECTED.tsv` lists the files with the
+  commits; `SOURCE` has the commit of the corrections that was read.
+- **What they mend**: an index outside its array, an array passed before
+  it is allocated, a variable read before it is set, an argument of the
+  wrong type, a format with a comma missing.
+- **A saved output may no longer match.** `NAME_test.txt` is what the
+  author's run of the published program wrote, and is kept as it was.
 
 ## How a program is built
 
@@ -72,8 +85,8 @@ links, as `/$HOME/lib/LIBRARY.o` or `-lLIBRARY`; each is the directory
 ## What was added
 
 - `README.md`, `LICENSE`, `.gitattributes`.
-- `tools/select.pl`, which made this copy from a checkout of the archive
-  and makes it again: `perl tools/select.pl <archive> . <commit>`.
+- `tools/select.pl`, which made this copy from checkouts of the archive
+  and of the corrections, and makes it again; its heading says how.
 - `MANIFEST.tsv`, `SELECTION.tsv`, `SOURCE` and `CORRECTED.tsv`, which the
   script wrote.
 
@@ -81,7 +94,7 @@ links, as `/$HOME/lib/LIBRARY.o` or `-lLIBRARY`; each is the directory
 
 - **Everything here but the files named under *What was added* is a copy of
   what the sources above published**: each file byte for byte as it was
-  there. Nothing else was changed,
+  there, or as a correction named above left it. Nothing else was changed,
   added to a file or taken from one.
 - **It is provided as it is, without warranty of any kind**, as the license
   says. Those who keep this copy wrote none of the codes, have not checked
