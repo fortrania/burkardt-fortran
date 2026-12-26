@@ -1,0 +1,1698 @@
+directory	verdict	fortran files	routines	licence blocks	page	left out
+allocatable_array_test	a routine with no licence block	1	4	3	MIT	
+alpert_rule	kept	1	23	23	MIT	
+alpert_rule_test	kept	1	10	10	MIT	
+analemma	another author named	1	4	4	MIT	
+analemma_test	no Fortran file	0	0	0	MIT	
+annulus_monte_carlo	kept	1	5	5	MIT	
+annulus_monte_carlo_test	kept	1	3	3	MIT	
+annulus_rule	another author named	1	10	10	MIT	
+annulus_rule_test	links annulus_rule: another author named	1	4	4	MIT	
+apportionment	kept	1	26	26	MIT	
+apportionment_test	kept	1	9	9	MIT	
+args	kept	1	2	2	MIT	
+args_test	no Fortran file	0	0	0	MIT	
+arpack	no licence block	3	33	0	unsaid	
+arpack_test	another author named	2	8	2	unsaid	
+asa005	an algorithm of a journal	1	5	5	MIT	
+asa005_test	an algorithm of a journal	1	3	3	MIT	
+asa006	an algorithm of a journal	1	2	2	MIT	
+asa006_test	an algorithm of a journal	1	5	5	MIT	
+asa007	an algorithm of a journal	1	2	2	MIT	
+asa007_test	an algorithm of a journal	1	4	4	MIT	
+asa032	an algorithm of a journal	1	3	3	MIT	
+asa032_test	an algorithm of a journal	1	3	3	MIT	
+asa047	an algorithm of a journal	1	1	1	MIT	
+asa047_test	an algorithm of a journal	1	10	10	MIT	
+asa053	an algorithm of a journal	1	8	8	MIT	
+asa053_test	an algorithm of a journal	1	4	4	MIT	
+asa058	an algorithm of a journal	1	1	1	MIT	
+asa058_test	an algorithm of a journal	1	3	3	MIT	
+asa063	an algorithm of a journal	1	3	3	MIT	
+asa063_test	an algorithm of a journal	1	3	3	MIT	
+asa066	an algorithm of a journal	1	4	4	MIT	
+asa066_test	an algorithm of a journal	1	5	5	MIT	
+asa076	an algorithm of a journal	1	4	4	MIT	
+asa076_test	an algorithm of a journal	1	4	4	MIT	
+asa082	an algorithm of a journal	1	3	3	MIT	
+asa082_test	an algorithm of a journal	1	5	5	MIT	
+asa091	an algorithm of a journal	1	6	6	MIT	
+asa091_test	an algorithm of a journal	1	4	4	MIT	
+asa103	an algorithm of a journal	1	2	2	MIT	
+asa103_test	an algorithm of a journal	1	3	3	MIT	
+asa109	an algorithm of a journal	1	4	3	MIT	
+asa109_test	an algorithm of a journal	1	4	4	MIT	
+asa111	an algorithm of a journal	1	2	2	MIT	
+asa111_test	an algorithm of a journal	1	3	3	MIT	
+asa113	an algorithm of a journal	1	2	2	MIT	
+asa113_test	an algorithm of a journal	1	5	5	MIT	
+asa121	an algorithm of a journal	1	2	2	MIT	
+asa121_test	an algorithm of a journal	1	3	3	MIT	
+asa136	an algorithm of a journal	1	3	3	MIT	
+asa136_test	an algorithm of a journal	1	3	3	MIT	
+asa144	an algorithm of a journal	1	4	4	MIT	
+asa144_test	an algorithm of a journal	1	3	3	MIT	
+asa147	an algorithm of a journal	1	3	3	MIT	
+asa147_test	an algorithm of a journal	1	3	3	MIT	
+asa152	an algorithm of a journal	1	6	6	MIT	
+asa152_test	an algorithm of a journal	1	4	4	MIT	
+asa159	an algorithm of a journal	1	4	4	MIT	
+asa159_test	an algorithm of a journal	1	3	3	MIT	
+asa172	an algorithm of a journal	1	1	1	MIT	
+asa172_test	an algorithm of a journal	1	4	4	MIT	
+asa183	an algorithm of a journal	1	3	3	MIT	
+asa183_test	an algorithm of a journal	1	7	7	MIT	
+asa189	an algorithm of a journal	1	10	10	MIT	
+asa189_test	an algorithm of a journal	1	3	3	MIT	
+asa205	an algorithm of a journal	1	4	4	MIT	
+asa205_test	an algorithm of a journal	1	9	9	MIT	
+asa226	an algorithm of a journal	1	4	4	MIT	
+asa226_test	an algorithm of a journal	1	3	3	MIT	
+asa239	an algorithm of a journal	1	4	4	MIT	
+asa239_test	an algorithm of a journal	1	3	3	MIT	
+asa241	an algorithm of a journal	1	3	3	MIT	
+asa241_test	an algorithm of a journal	1	3	3	MIT	
+asa243	an algorithm of a journal	1	5	5	MIT	
+asa243_test	an algorithm of a journal	1	3	3	MIT	
+asa245	an algorithm of a journal	1	3	3	MIT	
+asa245_test	an algorithm of a journal	1	5	5	MIT	
+asa266	an algorithm of a journal	1	30	30	MIT	
+asa266_test	an algorithm of a journal	1	13	13	MIT	
+asa299	an algorithm of a journal	1	1	1	MIT	
+asa299_test	an algorithm of a journal	1	3	3	MIT	
+asa310	an algorithm of a journal	1	7	7	MIT	
+asa310_test	an algorithm of a journal	1	3	3	MIT	
+asa314	an algorithm of a journal	1	6	6	MIT	
+asa314_test	an algorithm of a journal	1	3	3	MIT	
+atbash	kept	1	2	2	MIT	
+atbash_test	kept	1	3	3	MIT	
+backtrack_binary_rc	kept	1	2	2	MIT	
+backtrack_binary_rc_test	kept	1	3	3	MIT	
+backward_euler	kept	1	1	1	MIT	
+backward_euler_test	links fsolve: another author named	1	11	11	MIT	
+ball_grid	kept	1	6	6	MIT	
+ball_grid_test	kept	1	2	2	MIT	ball_grid_test01.png
+ball_integrals	kept	1	7	7	MIT	
+ball_integrals_test	kept	1	2	2	MIT	
+ball_monte_carlo	kept	1	6	6	MIT	
+ball_monte_carlo_test	kept	1	2	2	MIT	
+band_qr	a licence other than MIT	1	13	13	other	
+band_qr_test	its page does not say MIT	1	4	4	other	
+barycentric_interp_1d	kept	1	3	3	MIT	
+barycentric_interp_1d_test	links r8lib: another author named	1	4	4	MIT	
+bdf2	kept	1	1	1	MIT	
+bdf2_test	links fsolve: another author named	1	11	11	MIT	
+bdmlib	another author named	1	32	32	MIT	
+bdmlib_test	links bdmlib: another author named	1	3	3	MIT	
+bellman_ford	kept	1	6	6	MIT	
+bellman_ford_test	kept	1	2	2	MIT	
+bernstein_polynomial	kept	1	21	21	MIT	
+bernstein_polynomial_test	kept	1	13	13	MIT	
+besselj	another author named	1	14	4	MIT	
+besselj_test	links besselj: another author named	1	3	3	MIT	
+beta_nc	another author named	1	5	5	MIT	
+beta_nc_test	links beta_nc: another author named	1	2	2	MIT	
+bezier_surface	another author named	1	41	41	MIT	
+bezier_surface_test	links bezier_surface: another author named	1	4	4	MIT	
+biharmonic_exact	kept	1	6	6	MIT	
+biharmonic_exact_test	kept	1	2	2	MIT	
+bins	another author named	1	108	108	MIT	
+bins_test	links bins: another author named	1	17	17	MIT	
+bisection	kept	1	1	1	MIT	
+bisection_integer	kept	1	2	2	MIT	
+bisection_integer_test	kept	1	3	3	MIT	
+bisection_rc	kept	1	3	3	MIT	
+bisection_rc_test	kept	1	7	7	MIT	
+bisection_test	kept	1	6	6	MIT	
+bivar	another author named	1	9	9	MIT	
+bivar_test	links bivar: another author named	1	5	5	MIT	
+black_scholes	another author named	1	10	10	MIT	
+black_scholes_test	links black_scholes: another author named	1	6	6	MIT	
+blend	kept	1	24	24	MIT	
+blend_test	a licence other than MIT	1	40	40	MIT	
+box_behnken	kept	1	7	7	MIT	
+box_behnken_test	kept	1	3	3	MIT	
+brownian_motion_simulation	kept	1	9	9	MIT	
+brownian_motion_simulation_test	kept	1	1	1	MIT	displacement_1d.png displacement_2d.png displacement_3d.png motion_1d.png motion_2d.png
+bump	another author named	1	35	35	MIT	
+bump_test	no Fortran file	0	0	0	MIT	
+burgers_exact	another author named	1	11	11	MIT	
+burgers_exact_test	links burgers_exact: another author named	1	5	5	MIT	
+burgers_solution	another author named	1	11	11	MIT	
+burgers_solution_test	links burgers_solution: another author named	1	5	5	MIT	
+bvec	kept	1	22	22	MIT	
+bvec_test	kept	1	14	14	MIT	
+bvls	another author named	1	13	13	MIT	
+bvls_test	another author named	1	8	8	MIT	
+c8lib	kept	1	88	88	MIT	
+c8lib_test	links r8lib: another author named	1	70	70	MIT	
+c8poly	kept	1	2	2	MIT	
+c8poly_test	kept	1	5	5	MIT	
+c_comment	a licence other than MIT	1	4	4	MIT	
+c_comment_test	no Fortran file	0	0	0	MIT	
+caesar	kept	1	3	3	MIT	
+caesar_test	kept	1	1	1	MIT	
+calendar_nyt	kept	1	66	66	MIT	
+calendar_nyt_test	kept	1	5	5	MIT	
+calpak	kept	1	666	666	MIT	
+calpak_test	kept	1	133	133	MIT	
+candy_count	kept	1	6	6	MIT	candy_matrix.jpg
+candy_count_test	kept	1	5	5	MIT	
+cauchy_principal_value	kept	1	3	3	MIT	
+cauchy_principal_value_test	kept	1	5	5	MIT	
+ccn_rule	kept	1	13	13	MIT	
+ccn_rule_test	no Fortran file	0	0	0	MIT	
+ccs_io	kept	1	20	20	MIT	
+ccs_io_test	kept	1	3	3	MIT	
+ccs_to_st	kept	1	4	4	MIT	
+ccs_to_st_test	kept	1	3	3	MIT	
+cdflib	another author named	1	81	83	MIT	
+cdflib_test	links cdflib: another author named	1	29	29	MIT	
+cell	kept	1	35	35	MIT	
+cell_test	kept	1	3	3	MIT	
+cg	kept	1	40	40	MIT	
+cg_rc	kept	1	5	5	MIT	
+cg_rc_test	kept	1	3	3	MIT	
+cg_test	kept	1	8	8	MIT	
+change_making	kept	1	2	2	MIT	
+change_making_test	kept	1	3	3	MIT	
+channel	another author named	1	32	25	MIT	
+channel_test	no Fortran file	0	0	0	MIT	
+chebyshev	kept	1	4	4	MIT	
+chebyshev1_rule	another author named	1	17	17	MIT	
+chebyshev1_rule_test	no Fortran file	0	0	0	MIT	
+chebyshev2_rule	another author named	1	17	17	MIT	
+chebyshev2_rule_test	no Fortran file	0	0	0	MIT	
+chebyshev_interp_1d	kept	1	3	3	MIT	
+chebyshev_interp_1d_test	links qr_solve: another author named	1	2	2	MIT	
+chebyshev_polynomial	another author named	1	90	85	MIT	
+chebyshev_polynomial_test	links chebyshev_polynomial: another author named	1	54	54	MIT	
+chebyshev_series	another author named	1	12	12	MIT	
+chebyshev_series_test	another author named	1	4	4	MIT	
+chebyshev_test	kept	1	5	5	MIT	
+chrpak	another author named	1	326	326	MIT	
+chrpak_test	links chrpak: another author named	1	172	172	MIT	
+circle_arc_grid	kept	1	5	5	MIT	
+circle_arc_grid_test	kept	1	2	2	MIT	arc.png pentagon.png
+circle_integrals	kept	1	6	6	MIT	
+circle_integrals_test	kept	1	2	2	MIT	
+circle_monte_carlo	kept	1	6	6	MIT	
+circle_monte_carlo_test	kept	1	3	3	MIT	
+circle_packing	kept	1	18	18	MIT	
+circle_packing_test	no Fortran file	0	0	0	MIT	
+circle_rule	kept	1	3	3	MIT	
+circle_rule_test	kept	1	2	2	MIT	
+circle_segment	another author named	1	32	32	MIT	
+circle_segment_test	links circle_segment: another author named	1	10	10	MIT	
+clausen	kept	1	5	5	MIT	
+clausen_test	kept	1	2	2	MIT	
+clenshaw_curtis_grid	another author named	1	27	27	MIT	
+clenshaw_curtis_grid_test	links clenshaw_curtis_grid: another author named	1	22	22	MIT	
+clenshaw_curtis_rule	kept	1	12	12	MIT	
+clenshaw_curtis_rule_test	no Fortran file	0	0	0	MIT	
+closest_pair_brute	no licence block	1	1	0	MIT	
+closest_pair_brute_test	links closest_pair_brute: no licence block	1	3	3	MIT	
+closest_point_brute	kept	1	1	1	MIT	
+closest_point_brute_test	kept	1	2	2	MIT	
+cluster_energy	kept	1	16	16	MIT	
+cluster_energy_test	no Fortran file	0	0	0	MIT	
+codepack	another author named	1	170	170	MIT	
+codepack_test	links codepack: another author named	1	24	24	MIT	
+collatz_recursive	kept	1	2	2	MIT	
+collatz_recursive_test	kept	1	2	2	MIT	
+color_digraph_adj	another author named	1	20	20	MIT	
+color_digraph_adj_test	no Fortran file	0	0	0	MIT	
+color_graph_adj	another author named	1	30	30	MIT	
+color_graph_adj_test	links color_graph_adj: another author named	1	4	4	MIT	
+colored_noise	another author named	1	10	10	MIT	
+colored_noise_test	links colored_noise: another author named	1	1	1	MIT	
+combo	another author named	1	149	149	MIT	
+combo_test	links combo: another author named	1	139	139	MIT	
+communicator_mpi	kept	1	2	2	MIT	
+communicator_mpi_test	no Fortran file	0	0	0	MIT	
+companion_matrix	kept	1	6	6	MIT	
+companion_matrix_test	links toms493: an algorithm of a journal	1	23	23	MIT	
+compass_search	kept	1	3	3	MIT	
+compass_search_test	kept	1	24	24	MIT	
+complex_numbers_test	kept	1	8	8	MIT	
+components	kept	1	12	12	MIT	
+components_test	kept	1	4	4	MIT	
+condition	another author named	1	18	18	MIT	
+condition_test	links condition: another author named	1	4	4	MIT	
+continued_fraction	kept	1	13	13	MIT	
+continued_fraction_test	kept	1	1	1	MIT	
+cordic	another author named	1	22	22	MIT	
+cordic_test	links cordic: another author named	1	13	13	MIT	
+correlation	another author named	1	61	61	MIT	
+correlation_test	links correlation: another author named	1	7	7	MIT	
+cosine_transform	kept	1	3	3	MIT	
+cosine_transform_test	kept	1	2	2	MIT	
+crystal_coordinates	another author named	1	6	6	MIT	
+crystal_coordinates_test	no Fortran file	0	0	0	MIT	
+csv_io	kept	1	15	15	MIT	
+csv_io_test	kept	1	3	3	MIT	
+cube_arbq_rule	a licence other than MIT	1	23	23	MIT	
+cube_arbq_rule_test	a licence other than MIT	1	5	5	MIT	
+cube_exactness	kept	1	4	4	MIT	
+cube_exactness_test	kept	1	5	5	MIT	
+cube_felippa_rule	another author named	1	17	17	MIT	
+cube_felippa_rule_test	links cube_felippa_rule: another author named	1	1	1	MIT	
+cube_grid	kept	1	5	5	MIT	
+cube_grid_test	kept	1	4	4	MIT	
+cube_integrals	kept	1	6	6	MIT	
+cube_integrals_test	kept	1	2	2	MIT	
+cube_monte_carlo	kept	1	5	5	MIT	
+cube_monte_carlo_test	kept	1	2	2	MIT	
+cuda_loop	kept	1	2	2	MIT	
+cuda_loop_test	kept	1	1	1	MIT	
+cvt	kept	1	30	30	MIT	
+cvt_basis	kept	1	42	42	MIT	
+cvt_basis_flow	kept	1	60	60	MIT	
+cvt_basis_test	no Fortran file	0	0	0	MIT	
+cvt_box	a licence other than MIT	1	21	21	other	
+cvt_box_test	no Fortran file	0	0	0	other	
+cvt_test	kept	1	16	16	MIT	cvt_circle.png
+cvt_triangulation	kept	1	12	12	MIT	
+cvt_triangulation_test	no Fortran file	0	0	0	MIT	
+cvtp	kept	1	6	6	MIT	
+cvtp_test	kept	1	3	3	MIT	cvt_1x1.png cvt_1x1_double.png cvt_1x2.png cvt_1x2_double.png cvtp_1x1.png cvtp_1x1_double.png cvtp_1x2.png cvtp_1x2_double.png
+cyclic_reduction	a routine with no licence block	1	25	24	MIT	
+cyclic_reduction_test	links cyclic_reduction: a routine with no licence block	1	4	4	MIT	
+diaphony	kept	1	16	16	MIT	
+diaphony_test	no Fortran file	0	0	0	MIT	
+differ	kept	1	16	16	MIT	
+differ_test	kept	1	6	6	MIT	
+digraph_adj	another author named	1	52	50	MIT	
+digraph_adj_test	links digraph_adj: another author named	1	23	23	MIT	
+digraph_arc	another author named	1	15	15	MIT	
+digraph_arc_test	links digraph_arc: another author named	1	6	6	MIT	
+dijkstra	another author named	1	6	6	MIT	
+dijkstra_test	no Fortran file	0	0	0	MIT	
+discrete_pdf_sample_2d	kept	1	13	13	MIT	
+discrete_pdf_sample_2d_test	no Fortran file	0	0	0	MIT	
+disk01_integrals	kept	1	7	7	MIT	
+disk01_integrals_test	kept	1	2	2	MIT	
+disk01_monte_carlo	kept	1	6	6	MIT	
+disk01_monte_carlo_test	kept	1	2	2	MIT	
+disk01_positive_monte_carlo	kept	1	6	6	MIT	
+disk01_positive_monte_carlo_test	kept	1	2	2	MIT	
+disk01_rule	another author named	1	7	7	MIT	
+disk01_rule_test	links disk01_rule: another author named	1	2	2	MIT	
+disk_grid	kept	1	7	7	MIT	
+disk_grid_test	kept	1	3	3	MIT	disk_grid_test01.png disk_grid_test02.png
+disk_monte_carlo	kept	1	7	7	MIT	
+disk_monte_carlo_test	kept	1	3	3	MIT	
+disk_rule	another author named	1	8	8	MIT	
+disk_rule_test	links disk_rule: another author named	1	2	2	MIT	
+dislin_test	a version of another work	23	46	46	unsaid	
+distance_to_position	links nms: another author named	1	24	24	MIT	
+distance_to_position_test	no Fortran file	0	0	0	MIT	
+divdif	a routine with no licence block	1	46	45	MIT	
+divdif_test	links divdif: a routine with no licence block	1	26	26	MIT	
+doomsday	kept	1	6	6	MIT	
+doomsday_test	kept	1	4	4	MIT	
+dqed	no Fortran file	0	0	0	MIT	
+dqed_test	another author named	5	17	5	MIT	
+dream	another author named	1	34	34	MIT	
+dream_test	another author named	4	23	23	MIT	
+duel_simulation	kept	1	3	3	MIT	
+duel_simulation_test	no Fortran file	0	0	0	MIT	
+dutch	another author named	1	75	75	MIT	
+dutch_test	links dutch: another author named	1	14	14	MIT	
+edge	kept	1	18	18	MIT	
+edge_test	kept	1	8	8	MIT	fx1.png fx2.png fx3.png fx4.png fx5.png fx6.png fx7.png fxy1.png fxy2.png fxy3.png fxy4.png fxy5.png fxyz1_x.png fxyz1_y.png fxyz1_z.png
+eigs	kept	1	1	1	MIT	
+eigs_test	kept	1	7	7	MIT	
+eispack	another author named	1	88	85	MIT	
+eispack_test	links eispack: another author named	1	32	32	MIT	
+ellipse	kept	1	11	11	MIT	
+ellipse_grid	kept	1	7	7	MIT	
+ellipse_grid_test	kept	1	2	2	MIT	ellipse_grid_test01.png
+ellipse_monte_carlo	another author named	1	13	13	MIT	
+ellipse_monte_carlo_test	links ellipse_monte_carlo: another author named	1	4	4	MIT	
+ellipse_test	kept	1	12	12	MIT	
+ellipsoid	no Fortran file	0	0	0	MIT	
+ellipsoid_grid	kept	1	7	7	MIT	
+ellipsoid_grid_test	kept	1	2	2	MIT	ellipsoid_grid_test01.png
+ellipsoid_monte_carlo	another author named	1	15	15	MIT	
+ellipsoid_monte_carlo_test	links ellipsoid_monte_carlo: another author named	1	4	4	MIT	
+ellipsoid_test	links ellipsoid: no Fortran file	1	4	4	MIT	
+elliptic_integral	another author named	1	48	48	MIT	
+elliptic_integral_test	another author named	1	27	22	MIT	
+etdrk4	another author named	1	17	15	MIT	
+etdrk4_test	links etdrk4: another author named	1	6	6	MIT	
+euler	kept	1	4	4	MIT	
+euler_test	kept	1	4	4	MIT	euler_humps_test.png
+exactness	its page does not say MIT	1	15	15	other	
+exactness_test	its page does not say MIT	1	24	24	other	
+extract	a licence other than MIT	1	19	19	MIT	
+extract_test	no licence block	3	9	0	MIT	
+f90_combinatorics	no Fortran file	0	0	0	MIT	
+f90_exact	no Fortran file	0	0	0	MIT	
+f90_monte_carlo	no Fortran file	0	0	0	MIT	
+f90_ode_solver	no Fortran file	0	0	0	MIT	
+f90_random_test	kept	1	6	6	MIT	
+f90_rule	no Fortran file	0	0	0	MIT	
+f90_simulation	no Fortran file	0	0	0	unsaid	
+f90split	another author named	1	23	23	MIT	
+f90split_test	a routine with no licence block	14	22	2	MIT	
+fair_dice_simulation	kept	1	6	6	MIT	
+faure	kept	1	9	9	MIT	
+faure_test	kept	1	6	6	MIT	
+fd1d_advection_diffusion_steady	kept	1	5	5	MIT	
+fd1d_advection_diffusion_steady_test	no Fortran file	0	0	0	MIT	
+fd1d_advection_ftcs	kept	1	7	7	MIT	
+fd1d_advection_ftcs_test	no Fortran file	0	0	0	MIT	
+fd1d_advection_lax	kept	1	7	7	MIT	
+fd1d_advection_lax_test	no Fortran file	0	0	0	MIT	
+fd1d_advection_lax_wendroff	kept	1	7	7	MIT	
+fd1d_advection_lax_wendroff_test	no Fortran file	0	0	0	MIT	
+fd1d_burgers_lax	kept	1	5	5	MIT	
+fd1d_burgers_lax_test	no Fortran file	0	0	0	MIT	
+fd1d_burgers_leap	kept	1	5	5	MIT	
+fd1d_burgers_leap_test	no Fortran file	0	0	0	MIT	
+fd1d_bvp	kept	1	6	6	MIT	
+fd1d_bvp_test	kept	1	24	24	MIT	fd1d_bvp_test01.png fd1d_bvp_test02.png fd1d_bvp_test03.png fd1d_bvp_test04.png fd1d_bvp_test05.png
+fd1d_heat_explicit	kept	1	7	7	MIT	
+fd1d_heat_explicit_test	kept	1	6	6	MIT	plot_test01.png
+fd1d_heat_implicit	kept	1	10	10	MIT	
+fd1d_heat_implicit_test	no Fortran file	0	0	0	MIT	
+fd1d_heat_steady	kept	1	6	6	MIT	
+fd1d_heat_steady_test	kept	4	12	12	MIT	problem1.png problem2.png problem3.png problem4.png
+fd1d_predator_prey	another author named	1	6	2	MIT	
+fd1d_predator_prey_test	a routine with no licence block	1	3	1	MIT	
+fd1d_wave	kept	1	9	9	MIT	
+fd1d_wave_test	kept	1	11	11	MIT	test01.png test02.png
+fd2d_heat_steady	kept	1	9	9	MIT	
+fd2d_heat_steady_test	kept	1	5	5	MIT	test01.png
+fd2d_predator_prey	another author named	1	14	14	MIT	
+fd2d_predator_prey_test	no licence block	1	2	0	MIT	
+fd_predator_prey	kept	1	6	6	MIT	
+fd_predator_prey_test	no Fortran file	0	0	0	MIT	
+fem1d	kept	1	13	13	MIT	
+fem1d_adaptive	a version of another work	1	20	20	MIT	
+fem1d_adaptive_test	no Fortran file	0	0	0	MIT	
+fem1d_bvp_linear	kept	1	10	10	MIT	
+fem1d_bvp_linear_test	kept	1	67	67	MIT	h1.png l2.png mx.png
+fem1d_bvp_quadratic	kept	1	10	10	MIT	
+fem1d_bvp_quadratic_test	kept	1	67	67	MIT	h1.png l2.png mx.png
+fem1d_heat_steady	kept	1	7	7	MIT	
+fem1d_heat_steady_test	kept	1	5	5	MIT	
+fem1d_lagrange	kept	1	8	8	MIT	
+fem1d_lagrange_test	kept	1	7	7	MIT	
+fem1d_nonlinear	a version of another work	1	15	15	MIT	
+fem1d_nonlinear_test	no Fortran file	0	0	0	MIT	
+fem1d_pack	another author named	1	7	7	MIT	
+fem1d_pack_test	links fem1d_pack: another author named	1	3	3	MIT	
+fem1d_pmethod	another author named	1	15	15	MIT	
+fem1d_pmethod_test	no Fortran file	0	0	0	MIT	
+fem1d_project	kept	1	23	23	MIT	
+fem1d_project_test	no Fortran file	0	0	0	MIT	
+fem1d_sample	kept	1	21	21	MIT	
+fem1d_sample_test	no Fortran file	0	0	0	MIT	
+fem1d_test	no Fortran file	0	0	0	MIT	
+fem2d_bvp_linear	kept	1	10	10	MIT	
+fem2d_bvp_linear_test	kept	1	8	8	MIT	
+fem2d_bvp_quadratic	kept	1	10	10	MIT	
+fem2d_bvp_quadratic_test	kept	1	8	8	MIT	
+fem2d_bvp_serene	kept	1	19	19	MIT	
+fem2d_bvp_serene_test	kept	1	16	16	MIT	
+fem2d_heat	another author named	1	47	47	MIT	
+fem2d_heat_rectangle	a version of another work	1	31	31	MIT	
+fem2d_heat_rectangle_test	no Fortran file	0	0	0	MIT	
+fem2d_heat_test	no licence block	1	4	0	MIT	
+fem2d_pack	another author named	1	167	167	MIT	
+fem2d_pack_test	links fem2d_pack: another author named	1	29	29	MIT	
+fem2d_poisson_rectangle	a routine with no licence block	1	26	25	MIT	
+fem2d_poisson_rectangle_linear	kept	1	3	3	MIT	
+fem2d_poisson_rectangle_linear_test	no Fortran file	0	0	0	MIT	
+fem2d_poisson_rectangle_test	no Fortran file	0	0	0	MIT	
+fem2d_sample	another author named	1	30	30	MIT	
+fem2d_sample_test	no Fortran file	0	0	0	MIT	
+fem3d_pack	kept	1	26	26	MIT	
+fem3d_pack_test	kept	1	2	2	MIT	
+fem3d_sample	another author named	1	32	32	MIT	
+fem3d_sample_test	no Fortran file	0	0	0	MIT	
+fem_basis	kept	1	7	7	MIT	
+fem_basis_test	kept	1	9	9	MIT	
+fem_io	kept	1	28	28	MIT	
+fem_io_test	kept	1	3	3	MIT	
+fem_to_gmsh	kept	1	25	25	MIT	
+fem_to_gmsh_test	no Fortran file	0	0	0	MIT	
+fem_to_medit	kept	1	23	23	MIT	
+fem_to_medit_test	no Fortran file	0	0	0	MIT	
+fem_to_tec	its page does not say MIT	1	30	30	other	
+fem_to_tec_test	no Fortran file	0	0	0	other	
+fem_to_triangle	kept	1	24	24	MIT	
+fem_to_triangle_test	no Fortran file	0	0	0	MIT	
+fem_to_xml	kept	1	25	25	MIT	
+fem_to_xml_test	no Fortran file	0	0	0	MIT	
+feynman_kac_1d	another author named	1	3	3	MIT	
+feynman_kac_1d_test	no Fortran file	0	0	0	MIT	
+feynman_kac_2d	another author named	1	4	4	MIT	
+feynman_kac_2d_test	no Fortran file	0	0	0	MIT	
+feynman_kac_3d	another author named	1	4	4	MIT	
+feynman_kac_3d_test	no Fortran file	0	0	0	MIT	
+fft_openmp	another author named	1	6	6	MIT	
+fft_openmp_test	no Fortran file	0	0	0	MIT	
+fft_serial	another author named	1	6	1	MIT	
+fft_serial_test	no Fortran file	0	0	0	MIT	
+fftpack5	no licence block	1	176	0	other	
+fftpack51	no licence block	1	111	0	other	
+fftpack51_test	its page does not say MIT	1	23	23	other	
+fftpack5_test	links fftpack5: no licence block	1	36	36	MIT	
+fftw_test	kept	2	9	9	MIT	
+file_name_sequence	kept	1	2	2	MIT	
+file_name_sequence_test	kept	1	2	2	MIT	
+filon_rule	kept	1	5	5	MIT	
+filon_rule_test	kept	1	11	11	MIT	
+filum	kept	1	58	58	MIT	
+filum_test	kept	1	31	31	MIT	
+fire_simulation	a version of another work	1	10	10	MIT	
+fire_simulation_test	no Fortran file	0	0	0	MIT	
+fisher_exact	a routine with no licence block	1	8	5	MIT	
+fisher_exact_test	a routine with no licence block	1	7	5	MIT	
+fixcon	kept	1	8	8	MIT	
+fixcon_test	no licence block	1	2	0	MIT	
+flame_exact	another author named	1	4	3	MIT	
+flame_exact_test	a routine with no licence block	1	5	4	MIT	
+floyd	kept	1	5	5	MIT	
+floyd_test	kept	1	5	5	MIT	
+fn	another author named	1	106	106	MIT	
+fn_test	links fn: another author named	1	78	78	MIT	
+football_rank	kept	1	24	24	MIT	
+football_rank_test	no Fortran file	0	0	0	MIT	
+football_scores	kept	1	1	1	MIT	
+football_scores_test	kept	1	2	2	MIT	
+freefem_msh_io	kept	1	23	23	MIT	
+freefem_msh_io_test	kept	1	4	4	MIT	
+frieze	kept	1	30	30	MIT	
+frieze_test	no Fortran file	0	0	0	MIT	
+fsolve	another author named	1	21	21	MIT	
+fsolve_test	links fsolve: another author named	1	20	20	MIT	
+gauss_seidel	kept	1	4	4	MIT	
+gauss_seidel_test	kept	1	2	2	MIT	
+gdb_test	no licence block	1	4	0	MIT	
+gegenbauer_cc	another author named	1	11	10	MIT	
+gegenbauer_cc_test	links gegenbauer_cc: another author named	1	10	10	MIT	
+gegenbauer_exactness	another author named	1	18	18	MIT	
+gegenbauer_exactness_test	no Fortran file	0	0	0	MIT	
+gegenbauer_polynomial	another author named	1	17	17	MIT	
+gegenbauer_polynomial_test	links gegenbauer_polynomial: another author named	1	15	15	MIT	
+gegenbauer_rule	another author named	1	18	18	MIT	
+gegenbauer_rule_test	no Fortran file	0	0	0	MIT	
+gen_hermite_exactness	kept	1	16	16	MIT	
+gen_hermite_exactness_test	no Fortran file	0	0	0	MIT	
+gen_hermite_rule	another author named	1	19	19	MIT	
+gen_hermite_rule_test	no Fortran file	0	0	0	MIT	
+gen_laguerre_exactness	kept	1	16	16	MIT	
+gen_laguerre_exactness_test	no Fortran file	0	0	0	MIT	
+gen_laguerre_rule	another author named	1	19	19	MIT	
+gen_laguerre_rule_test	no Fortran file	0	0	0	MIT	
+gene_cluster	kept	1	19	19	MIT	
+gene_cluster_test	no Fortran file	0	0	0	MIT	
+geometry	another author named	1	490	488	MIT	
+geometry_test	links geometry: another author named	1	247	253	MIT	
+geompack	another author named	1	38	33	other	
+geompack_test	its page does not say MIT	1	9	9	other	
+gfortran_quadmath_test	a licence other than MIT	1	5	5	MIT	
+gl_fast_rule	another author named	1	8	8	MIT	
+gl_fast_rule_test	no licence block	1	8	0	MIT	
+glomin	another author named	1	1	1	MIT	
+glomin_test	links glomin: another author named	1	8	8	MIT	
+gmsh_io	kept	1	23	23	MIT	
+gmsh_io_test	kept	1	4	4	MIT	
+gmsh_to_fem	kept	1	13	13	MIT	
+gmsh_to_fem_test	no Fortran file	0	0	0	MIT	
+gprof_test	no licence block	1	9	0	MIT	
+grafpack	another author named	1	250	246	MIT	
+grafpack_test	links grafpack: another author named	1	82	82	MIT	
+graph_adj	another author named	1	62	60	MIT	
+graph_adj_test	links graph_adj: another author named	1	30	30	MIT	
+graph_arc	another author named	1	51	51	MIT	
+graph_arc_test	links graph_arc: another author named	1	18	18	MIT	
+graph_code	another author named	1	21	21	MIT	
+graph_code_test	no Fortran file	0	0	0	MIT	
+graph_dist	another author named	1	14	14	MIT	
+graph_dist_test	links graph_dist: another author named	1	10	10	MIT	
+graph_paper	kept	1	38	38	MIT	
+graph_paper_test	kept	1	1	1	MIT	hexagonal_1.png hexagonal_2.png hexagonal_3.png hexagonal_4.png hexagonal_5.png polar_1.png staggered_2.png sudoku_blank.png sudoku_filled.png triangular_1.png triangular_2.png uniform_1.png uniform_2.png uniform_3.png uniform_4.png
+graph_theory	another author named	1	128	124	MIT	
+graph_theory_test	links graph_theory: another author named	1	17	17	MIT	
+graphics_dislin_test	kept	8	93	93	MIT	album_bar.png circle_scatters.png geyser_bar.png grid_surface.png lissajous_plot.png lynx_plot.png orbital_line_contour.png random_scatter.png
+graphics_gnuplot_test	kept	4	14	14	MIT	album_bar.png corkscrew_plot3d.png grid_surface.png mario_fill.png predator_plot3d.png
+grf_io	kept	1	17	17	MIT	
+grf_io_test	kept	1	3	3	MIT	
+grf_to_eps	its page does not say MIT	1	36	36	other	
+grf_to_eps_test	no Fortran file	0	0	0	other	
+grf_to_xyl	kept	1	27	27	MIT	
+grf_to_xyl_test	no Fortran file	0	0	0	MIT	
+haar	its page does not say MIT	1	10	10	other	
+haar_test	links haar: its page does not say MIT	1	4	4	MIT	
+haar_transform	kept	1	10	10	MIT	
+haar_transform_test	kept	1	4	4	MIT	
+halton	kept	1	8	8	MIT	
+halton_test	kept	1	5	5	MIT	
+hammersley	kept	1	7	7	MIT	
+hammersley_test	kept	1	4	4	MIT	
+hankel_cholesky	another author named	1	6	6	MIT	
+hankel_cholesky_test	links hankel_cholesky: another author named	1	2	2	MIT	
+hankel_spd	another author named	1	5	5	MIT	
+hankel_spd_test	links hankel_spd: another author named	1	3	3	MIT	
+hb_io	kept	1	29	29	MIT	
+hb_io_test	kept	1	14	14	MIT	
+hb_to_st	a version of another work	1	3	3	MIT	
+hb_to_st_test	no Fortran file	0	0	0	MIT	
+heat_mpi	kept	1	6	6	MIT	
+heat_mpi_test	no Fortran file	0	0	0	MIT	
+heated_plate	another author named	1	2	2	MIT	
+heated_plate_openmp	another author named	1	2	2	MIT	
+heated_plate_openmp_test	no Fortran file	0	0	0	MIT	
+heated_plate_test	no Fortran file	0	0	0	MIT	
+hello	kept	1	1	1	MIT	
+hello_mpi	kept	1	2	2	MIT	
+hello_mpi_test	no Fortran file	0	0	0	MIT	
+hello_openmp	kept	1	2	2	MIT	
+hello_openmp_test	no Fortran file	0	0	0	MIT	
+hello_test	no Fortran file	0	0	0	MIT	
+helmholtz_openmp	another author named	1	10	10	MIT	
+helmholtz_openmp_test	no Fortran file	0	0	0	MIT	
+hermite_cubic	kept	1	15	15	MIT	
+hermite_cubic_test	kept	1	19	19	MIT	
+hermite_exactness	kept	1	17	17	MIT	
+hermite_exactness_test	no Fortran file	0	0	0	MIT	
+hermite_integrands	another author named	1	39	39	MIT	
+hermite_integrands_test	links hermite_integrands: another author named	1	7	7	MIT	
+hermite_interpolant	kept	1	18	18	MIT	
+hermite_interpolant_test	kept	1	9	9	MIT	
+hermite_polynomial	another author named	1	37	37	MIT	
+hermite_polynomial_test	links hermite_polynomial: another author named	1	17	17	MIT	
+hermite_product_polynomial	kept	1	28	28	MIT	
+hermite_product_polynomial_test	kept	1	6	6	MIT	
+hermite_rule	another author named	1	18	18	MIT	
+hermite_rule_test	no Fortran file	0	0	0	MIT	
+hex_grid	a routine with no licence block	1	17	16	MIT	
+hex_grid_angle	kept	1	18	18	MIT	
+hex_grid_angle_test	kept	1	7	7	MIT	hex_grid_angle_01_dataset.png hex_grid_angle_dataset.png
+hex_grid_test	links hex_grid: a routine with no licence block	1	13	13	MIT	
+hexahedron_jaskowiec_rule	another author named	1	17	17	MIT	
+hexahedron_jaskowiec_rule_test	a licence other than MIT	1	5	5	MIT	
+hexahedron_witherden_rule	no Fortran file	0	0	0	MIT	
+hexahedron_witherden_rule_test	a licence other than MIT	1	5	5	MIT	
+high_card_simulation	kept	1	8	8	MIT	
+high_card_simulation_test	kept	1	4	4	MIT	test02.png test03.png
+hilbert_curve	kept	1	3	3	MIT	
+hilbert_curve_test	a routine with no licence block	1	5	1	MIT	
+humps	kept	1	9	9	MIT	
+humps_test	kept	1	5	5	MIT	humps_antideriv.png humps_deriv.png humps_deriv2.png humps_fun.png
+hyper_2f1	no licence block	1	22	0	MIT	
+hyper_2f1_test	links hyper_2f1: no licence block	1	6	6	MIT	
+hyperball_integrals	kept	1	7	7	MIT	
+hyperball_integrals_test	kept	1	3	3	MIT	
+hyperball_monte_carlo	kept	1	6	6	MIT	
+hyperball_monte_carlo_test	kept	1	3	3	MIT	
+hypercube_exactness	another author named	1	18	18	other	
+hypercube_exactness_test	no Fortran file	0	0	0	MIT	
+hypercube_grid	kept	1	6	6	MIT	
+hypercube_grid_test	kept	1	4	4	MIT	
+hypercube_integrals	kept	1	6	6	MIT	
+hypercube_integrals_test	kept	1	3	3	MIT	
+hypercube_monte_carlo	kept	1	5	5	MIT	
+hypercube_monte_carlo_test	kept	1	3	3	MIT	
+hypergeometric	another author named	1	21	21	MIT	
+hypergeometric_test	links hypergeometric: another author named	1	4	4	MIT	
+hypersphere	kept	1	20	20	MIT	
+hypersphere_integrals	kept	1	7	7	MIT	
+hypersphere_integrals_test	kept	1	3	3	MIT	
+hypersphere_monte_carlo	kept	1	6	6	MIT	
+hypersphere_monte_carlo_test	kept	1	3	3	MIT	
+hypersphere_test	kept	1	7	7	MIT	
+i4lib	another author named	1	306	306	MIT	
+i4lib_test	links i4lib: another author named	1	201	201	MIT	
+interp	kept	1	23	23	MIT	
+interp_test	kept	1	6	6	MIT	
+intlib	another author named	1	25	25	MIT	
+intlib_test	no licence block	1	41	0	MIT	
+is_prime	kept	1	3	3	MIT	
+is_prime_test	kept	1	6	6	MIT	
+ising_2d_simulation	kept	1	15	15	MIT	
+ising_2d_simulation_test	no Fortran file	0	0	0	MIT	
+ising_3d_simulation	kept	1	5	5	MIT	
+ising_3d_simulation_test	no Fortran file	0	0	0	MIT	
+jacobi	kept	1	4	4	MIT	
+jacobi_eigenvalue	kept	1	9	9	MIT	
+jacobi_eigenvalue_test	kept	1	4	4	MIT	
+jacobi_exactness	another author named	1	18	18	MIT	
+jacobi_exactness_test	no Fortran file	0	0	0	MIT	
+jacobi_openmp	kept	1	2	2	MIT	
+jacobi_openmp_test	no Fortran file	0	0	0	MIT	
+jacobi_polynomial	another author named	1	13	13	MIT	
+jacobi_polynomial_test	links jacobi_polynomial: another author named	1	6	6	MIT	
+jacobi_rule	another author named	1	18	18	MIT	
+jacobi_rule_test	no Fortran file	0	0	0	MIT	
+jacobi_test	kept	1	2	2	MIT	
+kdv_exact	a routine with no licence block	1	5	4	MIT	
+kdv_exact_test	a routine with no licence block	1	7	5	MIT	
+ketel_one	kept	1	6	6	MIT	
+ketel_one_test	no Fortran file	0	0	0	MIT	
+kmeans	another author named	1	34	34	MIT	
+kmeans_test	links kmeans: another author named	1	17	17	MIT	
+knapsack_brute	kept	1	2	2	MIT	
+knapsack_brute_test	kept	1	5	5	MIT	
+knapsack_random	kept	1	4	4	MIT	
+knapsack_rational	kept	1	2	2	MIT	
+knapsack_rational_test	kept	1	4	4	MIT	
+knapsack_values	kept	1	1	1	MIT	
+knapsack_values_test	kept	1	2	2	MIT	
+kronrod	another author named	1	5	5	MIT	
+kronrod_test	links kronrod: another author named	1	5	5	MIT	
+l4lib	kept	1	18	18	MIT	
+l4lib_test	kept	1	17	17	MIT	
+lagrange_approx_1d	kept	1	2	2	MIT	
+lagrange_approx_1d_test	links qr_solve: another author named	1	3	3	MIT	
+lagrange_interp_1d	kept	1	2	2	MIT	
+lagrange_interp_1d_test	links r8lib: another author named	1	5	5	MIT	
+lagrange_interp_2d	kept	1	2	2	MIT	
+lagrange_interp_2d_test	links r8lib: another author named	1	2	2	MIT	
+lagrange_interp_nd	kept	1	9	9	MIT	
+lagrange_interp_nd_test	links r8lib: another author named	1	12	12	MIT	
+lagrange_nd	kept	1	46	46	MIT	
+lagrange_nd_test	a routine with no licence block	1	13	12	MIT	
+laguerre_exactness	kept	1	17	17	MIT	
+laguerre_exactness_test	no Fortran file	0	0	0	MIT	
+laguerre_integrands	another author named	1	93	93	MIT	
+laguerre_integrands_test	links laguerre_integrands: another author named	1	6	6	MIT	
+laguerre_polynomial	another author named	1	26	26	MIT	
+laguerre_polynomial_test	links laguerre_polynomial: another author named	1	9	9	MIT	
+laguerre_rule	another author named	1	19	19	MIT	
+laguerre_rule_test	no Fortran file	0	0	0	MIT	
+lambert_w	another author named	1	1	1	MIT	
+lambert_w_test	links lambert_w: another author named	1	4	4	MIT	
+lapack_d	no licence block	1	382	0	MIT	
+lapack_d_test	a licence other than MIT	1	21	20	other	
+lapack_test	kept	1	24	24	MIT	
+laplacian_matrix	kept	1	37	37	MIT	
+laplacian_matrix_test	kept	1	7	7	MIT	
+latin_center	kept	1	9	9	MIT	
+latin_center_test	kept	1	3	3	MIT	
+latin_cover	kept	1	13	13	MIT	
+latin_cover_test	kept	1	4	4	MIT	
+latin_edge	kept	1	9	9	MIT	
+latin_edge_test	kept	1	3	3	MIT	
+latin_random	kept	1	10	10	MIT	
+latin_random_test	kept	1	2	2	MIT	
+latinize	kept	1	21	21	MIT	
+latinize_test	kept	1	2	2	MIT	cvt_02_00010.latin.png cvt_02_00010.png
+lattice_rule	kept	1	25	25	MIT	
+lattice_rule_test	kept	1	16	16	MIT	f144.png f21.png
+lau_np	another author named	1	34	3	MIT	
+lau_np_test	links lau_np: another author named	1	14	14	MIT	
+laupack	no licence block	1	50	0	MIT	
+laupack_test	no licence block	1	25	0	MIT	
+lcvt	kept	1	31	31	MIT	
+lcvt_test	kept	1	3	3	MIT	
+lebesgue	another author named	1	17	17	MIT	
+lebesgue_test	links lebesgue: another author named	1	10	10	MIT	
+legendre_exactness	kept	1	16	16	MIT	
+legendre_exactness_test	no Fortran file	0	0	0	MIT	
+legendre_fast_rule	another author named	1	19	19	MIT	
+legendre_fast_rule_test	no Fortran file	0	0	0	MIT	
+legendre_polynomial	another author named	1	28	28	MIT	
+legendre_polynomial_test	links legendre_polynomial: another author named	1	16	16	MIT	
+legendre_product_polynomial	kept	1	35	35	MIT	
+legendre_product_polynomial_test	kept	1	34	34	MIT	
+legendre_rule	another author named	1	17	17	MIT	
+legendre_rule_test	no Fortran file	0	0	0	MIT	
+legendre_shifted_polynomial	kept	1	3	3	MIT	
+legendre_shifted_polynomial_test	kept	1	2	2	MIT	
+levenshtein_distance	kept	1	1	1	MIT	
+levenshtein_distance_test	kept	1	2	2	MIT	
+levenshtein_matrix	kept	1	1	1	MIT	
+levenshtein_matrix_test	kept	1	2	2	MIT	
+line_cvt_lloyd	kept	1	13	13	MIT	
+line_cvt_lloyd_test	kept	1	5	5	MIT	test01_energy.png test01_evolution.png test01_motion.png test02_energy.png test02_evolution.png test02_motion.png test03_energy.png test03_evolution.png test03_motion.png test04_energy.png test04_evolution.png test04_motion.png
+line_fekete_rule	kept	1	6	6	MIT	
+line_fekete_rule_test	links qr_solve: another author named	1	4	4	MIT	
+line_felippa_rule	kept	1	11	11	MIT	
+line_felippa_rule_test	kept	1	1	1	MIT	
+line_grid	kept	1	3	3	MIT	
+line_grid_test	kept	1	4	4	MIT	
+line_integrals	kept	1	5	5	MIT	
+line_integrals_test	kept	1	2	2	MIT	
+line_monte_carlo	kept	1	6	6	MIT	
+line_monte_carlo_test	kept	1	3	3	MIT	
+line_ncc_rule	kept	1	3	3	MIT	
+line_ncc_rule_test	kept	1	3	3	MIT	
+line_nco_rule	kept	1	3	3	MIT	
+line_nco_rule_test	kept	1	3	3	MIT	
+linear_algebra	no Fortran file	0	0	0	unsaid	
+linpack_bench	another author named	1	9	9	MIT	
+linpack_bench_test	no Fortran file	0	0	0	MIT	
+linpack_d	a version of another work	1	40	40	MIT	
+linpack_d_test	links linpack_d: a version of another work	1	34	34	MIT	
+linpack_z	a version of another work	1	54	54	MIT	
+linpack_z_test	another author named	1	45	45	MIT	
+llsq	kept	1	3	3	MIT	
+llsq_test	kept	1	3	3	MIT	
+lobatto_polynomial	kept	1	8	8	MIT	
+lobatto_polynomial_test	kept	1	4	4	MIT	test_derivative.png test_value.png
+local_min	another author named	1	1	1	MIT	
+local_min_rc	kept	1	1	1	MIT	
+local_min_rc_test	kept	1	10	10	MIT	
+local_min_test	links local_min: another author named	1	10	10	MIT	
+log_normal	another author named	1	19	19	MIT	
+log_normal_test	links log_normal: another author named	1	3	3	MIT	
+log_normal_truncated_ab	another author named	1	22	22	MIT	
+log_normal_truncated_ab_test	links log_normal_truncated_ab: another author named	1	3	3	MIT	
+logistic_exact	a routine with no licence block	1	3	2	MIT	
+logistic_exact_test	a routine with no licence block	1	5	4	MIT	
+lorenz_ode	kept	1	6	6	MIT	
+lorenz_ode_test	no Fortran file	0	0	0	MIT	
+machar	another author named	1	3	3	MIT	
+machar_test	links machar: another author named	1	3	3	MIT	
+machine	another author named	1	3	3	MIT	
+machine_test	links machine: another author named	1	5	5	MIT	
+mandelbrot	kept	1	6	6	MIT	
+mandelbrot_openmp	kept	1	2	2	MIT	
+mandelbrot_openmp_test	no Fortran file	0	0	0	MIT	
+mandelbrot_test	no Fortran file	0	0	0	MIT	
+matman	its page does not say MIT	1	117	117	other	
+matman_test	no Fortran file	0	0	0	other	
+matrix_chain_brute	kept	1	7	7	MIT	
+matrix_chain_brute_test	kept	1	2	2	MIT	
+matrix_chain_dynamic	no Fortran file	0	0	0	MIT	
+matrix_chain_dynamic_test	links matrix_chain_dynamic: no Fortran file	1	2	2	MIT	
+matrix_exponential	another author named	1	3	3	MIT	
+matrix_exponential_test	links matrix_exponential: another author named	1	3	3	MIT	
+maze	kept	1	5	5	MIT	
+maze_test	kept	1	6	6	MIT	
+md	kept	1	5	5	MIT	
+md_openmp	another author named	1	6	6	MIT	
+md_openmp_test	no Fortran file	0	0	0	MIT	
+md_test	no Fortran file	0	0	0	MIT	
+medit_mesh_io	its page does not say MIT	1	24	24	other	
+medit_mesh_io_test	its page does not say MIT	1	5	5	other	
+medit_to_fem	its page does not say MIT	1	16	16	other	
+mgmres	another author named	1	11	11	MIT	
+mgmres_test	links mgmres: another author named	1	6	6	MIT	
+mgs	no licence block	1	1	0	MIT	
+mgs_test	a licence other than MIT	1	5	3	MIT	
+middle_square	kept	1	1	1	MIT	
+middle_square_test	kept	1	3	3	MIT	
+midpoint	kept	1	1	1	MIT	
+midpoint_adaptive	another author named	1	8	8	MIT	
+midpoint_adaptive_test	links fsolve: another author named	1	5	5	MIT	
+midpoint_explicit	kept	1	5	5	MIT	
+midpoint_explicit_test	no Fortran file	0	0	0	MIT	
+midpoint_fixed	kept	1	1	1	MIT	
+midpoint_fixed_test	kept	1	11	11	MIT	
+midpoint_test	links fsolve: another author named	1	14	14	MIT	
+minpack	a licence other than MIT	1	23	23	unsaid	
+minpack_test	its page does not say MIT	1	24	24	unsaid	
+mm_io	another author named	1	25	25	MIT	
+mm_io_test	links mm_io: another author named	1	8	8	MIT	
+monomial	kept	1	23	23	MIT	
+monomial_test	kept	1	19	19	MIT	
+monomial_value	kept	1	7	7	MIT	
+monomial_value_test	kept	1	2	2	MIT	
+multitask_mpi	its page does not say MIT	1	11	11	other	
+multitask_mpi_test	no Fortran file	0	0	0	other	
+multitask_openmp	its page does not say MIT	1	4	4	other	
+multitask_openmp_test	no Fortran file	0	0	0	other	
+mxm	kept	1	11	11	MIT	
+mxm_openmp	kept	1	2	2	MIT	
+mxm_openmp_test	no Fortran file	0	0	0	MIT	
+mxm_test	no Fortran file	0	0	0	MIT	
+naca	kept	1	7	7	MIT	
+naca_test	kept	1	4	4	MIT	cambered.png symmetric.png
+nas	another author named	1	18	18	MIT	
+nas_test	no Fortran file	0	0	0	MIT	
+navier_stokes_2d_exact	kept	1	27	27	MIT	
+navier_stokes_2d_exact_test	kept	1	35	35	MIT	gms.png lukas.png poiseuille.png spiral.png taylor.png vortex.png
+navier_stokes_3d_exact	another author named	1	7	7	MIT	
+navier_stokes_3d_exact_test	links navier_stokes_3d_exact: another author named	1	5	5	MIT	
+nearest_interp_1d	kept	1	1	1	MIT	
+nearest_interp_1d_test	links r8lib: another author named	1	3	3	MIT	
+neighbors_to_metis_graph	a licence other than MIT	1	25	25	MIT	
+neighbors_to_metis_graph_test	no Fortran file	0	0	0	MIT	
+newton_interp_1d	kept	1	2	2	MIT	
+newton_interp_1d_test	kept	1	9	9	MIT	plot01.png plot02.png plot03.png plot04.png plot05.png plot06.png plot07.png plot08.png
+newton_rc	its page does not say MIT	1	4	4	other	
+newton_rc_test	its page does not say MIT	1	11	11	other	
+niederreiter2	another author named	1	9	9	MIT	
+niederreiter2_test	links niederreiter2: another author named	1	3	3	MIT	
+nint_exactness_mixed	another author named	1	30	29	MIT	
+nint_exactness_mixed_test	no Fortran file	0	0	0	MIT	
+nms	another author named	1	225	229	MIT	
+nms_test	links nms: another author named	1	62	62	MIT	
+normal	a routine with no licence block	1	17	16	MIT	
+normal_dataset	another author named	1	12	12	MIT	
+normal_dataset_test	no Fortran file	0	0	0	MIT	
+normal_test	links normal: a routine with no licence block	1	10	10	MIT	
+obj_io	kept	1	22	22	MIT	
+obj_io_test	kept	1	6	6	MIT	
+ode	another author named	1	5	5	MIT	
+ode_test	links ode: another author named	1	4	4	MIT	
+openmp_test	another author named	6	24	16	MIT	
+optimize_test	another author named	1	7	7	MIT	
+ornstein_uhlenbeck	kept	1	6	6	MIT	
+ornstein_uhlenbeck_test	kept	1	3	3	MIT	ou_euler.png ou_euler_maruyama.png
+owen	another author named	1	15	15	MIT	
+owen_test	links owen: another author named	1	1	1	MIT	
+padua	kept	1	13	13	MIT	
+padua_test	kept	1	7	7	MIT	padua_00.png padua_01.png padua_02.png padua_03.png padua_04.png padua_05.png padua_06.png padua_07.png padua_08.png padua_09.png padua_10.png
+patterson_rule	kept	1	13	13	MIT	
+patterson_rule_test	no Fortran file	0	0	0	MIT	
+pbma_io	kept	1	16	16	MIT	
+pbma_io_test	kept	1	3	3	MIT	pbma_io_test_01.png pbma_io_test_02.png
+pce_burgers	another author named	1	6	6	other	
+pce_burgers_test	no Fortran file	0	0	0	other	
+pce_ode_hermite	its page does not say MIT	1	4	4	other	
+pce_ode_hermite_test	its page does not say MIT	1	4	4	other	
+pdb_to_xyz	kept	1	6	6	MIT	
+pdb_to_xyz_test	no Fortran file	0	0	0	MIT	
+pdflib	another author named	1	50	50	MIT	
+pdflib_test	links pdflib: another author named	1	7	7	MIT	
+pentominoes	kept	1	4	4	MIT	
+pentominoes_test	kept	1	3	3	MIT	F.png I.png L.png N.png P.png T.png U.png V.png W.png X.png Y.png Z.png
+persistence	kept	5	6	6	MIT	
+persistence_test	no Fortran file	0	0	0	MIT	
+pgma_io	kept	1	15	15	MIT	
+pgma_io_test	kept	1	5	5	MIT	pgma_io_test_01.png pgma_io_test_02.png pgma_io_test_03.png
+pink_noise	another author named	1	7	7	MIT	
+pink_noise_test	links pink_noise: another author named	1	5	5	MIT	
+plot_points	another author named	1	104	104	other	
+plot_points_test	no Fortran file	0	0	0	other	
+plot_to_ps	a routine with no licence block	1	64	63	MIT	
+plot_to_ps_test	no Fortran file	0	0	0	MIT	
+poisson_1d	kept	1	2	2	MIT	
+poisson_1d_multigrid	another author named	1	6	6	MIT	
+poisson_1d_multigrid_test	links poisson_1d_multigrid: another author named	1	9	9	MIT	
+poisson_1d_test	kept	1	9	9	MIT	
+poisson_2d	kept	1	3	3	MIT	
+poisson_2d_test	kept	1	6	6	MIT	
+poisson_openmp	kept	1	7	7	MIT	
+poisson_openmp_test	no Fortran file	0	0	0	MIT	
+poisson_simulation	kept	1	11	11	MIT	
+poisson_simulation_test	kept	1	3	3	MIT	poisson_events.png poisson_timeline.png poisson_times.png
+polpak	another author named	1	196	196	MIT	
+polpak_test	links polpak: another author named	1	134	134	MIT	
+polygon	another author named	1	53	53	MIT	
+polygon_grid	kept	1	9	9	MIT	
+polygon_grid_test	kept	1	5	5	MIT	ell.png quad.png triangle.png
+polygon_integrals	kept	1	6	6	MIT	
+polygon_integrals_test	kept	1	2	2	MIT	
+polygon_monte_carlo	another author named	1	17	17	MIT	
+polygon_monte_carlo_test	links polygon_monte_carlo: another author named	1	3	3	MIT	
+polygon_test	links polygon: another author named	1	23	23	MIT	
+polygon_triangulate	another author named	1	26	26	MIT	
+polygon_triangulate_test	links polygon_triangulate: another author named	1	5	5	MIT	
+polynomial	kept	1	29	29	MIT	
+polynomial_conversion	another author named	1	30	30	MIT	
+polynomial_conversion_test	links polynomial_conversion: another author named	1	36	36	MIT	
+polynomial_root_bound	kept	1	3	3	MIT	
+polynomial_root_bound_test	kept	1	6	6	MIT	
+polynomial_test	kept	1	10	10	MIT	
+polynomials	kept	1	86	86	MIT	
+polynomials_test	kept	1	1	1	MIT	
+polyominoes	kept	1	20	20	MIT	
+polyominoes_test	kept	1	16	16	MIT	F.png I.png L.png N.png P.png T.png U.png V.png W.png X.png Y.png Z.png
+porous_medium_exact	a routine with no licence block	1	5	3	MIT	
+porous_medium_exact_test	a routine with no licence block	1	5	4	MIT	
+power_method	kept	1	6	6	MIT	
+power_method_test	kept	1	4	4	MIT	
+power_rule	kept	1	18	18	MIT	
+power_rule_test	no Fortran file	0	0	0	MIT	
+ppma_io	kept	1	16	16	MIT	
+ppma_io_test	kept	1	3	3	MIT	test01.png test02.png
+pppack	no licence block	1	42	0	unsaid	
+pppack_test	another author named	1	32	32	unsaid	
+praxis	another author named	1	13	13	MIT	
+praxis_test	links praxis: another author named	1	27	27	MIT	
+predator_prey_ode	kept	1	6	6	MIT	
+predator_prey_ode_test	kept	1	5	5	MIT	predator_prey_euler.png predator_prey_midpoint.png
+prime	kept	1	2	2	MIT	
+prime_mpi	kept	1	3	3	MIT	
+prime_mpi_test	no Fortran file	0	0	0	MIT	
+prime_openmp	kept	1	4	4	MIT	
+prime_openmp_test	no Fortran file	0	0	0	MIT	
+prime_pi	kept	1	2	2	MIT	
+prime_pi_test	kept	1	4	4	MIT	
+prime_test	kept	1	2	2	MIT	
+prism_jaskowiec_rule	another author named	1	28	28	MIT	
+prism_jaskowiec_rule_test	a licence other than MIT	1	5	5	MIT	
+prism_witherden_rule	no Fortran file	0	0	0	MIT	
+prism_witherden_rule_test	a licence other than MIT	1	5	5	MIT	
+prob	another author named	1	650	649	MIT	
+prob_test	links prob: another author named	1	192	193	MIT	
+product_rule	kept	1	18	18	MIT	
+product_rule_test	no Fortran file	0	0	0	MIT	
+ps_gg_align	another author named	1	28	28	MIT	
+ps_gg_align_test	links ps_gg_align: another author named	1	12	12	MIT	
+ps_lg_align	another author named	1	34	34	MIT	
+ps_lg_align_test	links ps_lg_align: another author named	1	16	16	MIT	
+ps_qg_align	another author named	1	33	33	MIT	
+ps_qg_align_test	links ps_qg_align: another author named	1	11	11	MIT	
+ps_write	a licence other than MIT	1	68	1	MIT	
+ps_write_test	a licence other than MIT	1	14	13	MIT	
+puzzles	another author named	7	33	33	MIT	
+pwl_approx_1d	kept	1	3	3	MIT	
+pwl_approx_1d_test	links qr_solve: another author named	1	2	2	MIT	
+pwl_interp_1d	kept	1	2	2	MIT	
+pwl_interp_1d_test	links r8lib: another author named	1	4	4	MIT	
+pwl_interp_2d	kept	1	1	1	MIT	
+pwl_interp_2d_scattered	another author named	1	18	17	MIT	
+pwl_interp_2d_scattered_test	links pwl_interp_2d_scattered: another author named	1	4	4	MIT	
+pwl_interp_2d_test	links r8lib: another author named	1	2	2	MIT	
+pwl_product_integral	kept	1	4	4	MIT	
+pwl_product_integral_test	kept	1	5	5	MIT	
+pyramid_exactness	another author named	1	20	20	MIT	
+pyramid_exactness_test	no Fortran file	0	0	0	MIT	
+pyramid_felippa_rule	another author named	1	18	18	MIT	
+pyramid_felippa_rule_test	links pyramid_felippa_rule: another author named	1	3	3	MIT	
+pyramid_grid	kept	1	10	10	MIT	
+pyramid_grid_test	kept	1	4	4	MIT	pyramid_unit.png
+pyramid_integrals	kept	1	9	9	MIT	
+pyramid_integrals_test	kept	1	3	3	MIT	
+pyramid_jaskowiec_rule	another author named	1	30	30	MIT	
+pyramid_jaskowiec_rule_test	a licence other than MIT	1	5	5	MIT	
+pyramid_monte_carlo	kept	1	10	10	MIT	
+pyramid_monte_carlo_test	kept	1	2	2	MIT	
+pyramid_rule	another author named	1	11	11	MIT	
+pyramid_rule_test	no Fortran file	0	0	0	MIT	
+pyramid_witherden_rule	another author named	1	20	20	MIT	
+pyramid_witherden_rule_test	a licence other than MIT	1	5	5	MIT	
+qr_solve	another author named	1	16	11	MIT	
+qr_solve_test	links qr_solve: another author named	1	5	5	MIT	
+quad_mpi	kept	1	3	3	MIT	
+quad_mpi_test	no Fortran file	0	0	0	MIT	
+quad_openmp	kept	1	3	3	MIT	
+quad_openmp_test	no Fortran file	0	0	0	MIT	
+quad_rule	another author named	1	94	94	MIT	
+quad_rule_test	links quad_rule: another author named	1	65	65	MIT	
+quad_serial	kept	1	1	1	MIT	
+quad_serial_test	kept	1	3	3	MIT	
+quadmom	a version of another work	1	23	23	MIT	
+quadmom_test	links quadmom: a version of another work	1	9	9	MIT	
+quadpack	another author named	1	38	2	unsaid	
+quadpack_test	no licence block	1	25	0	unsaid	
+quadrature_golub_welsch	another author named	1	7	7	MIT	
+quadrature_golub_welsch_test	links quadrature_golub_welsch: another author named	1	10	10	MIT	
+quadrature_least_squares	kept	1	2	2	MIT	
+quadrature_least_squares_test	links qr_solve: another author named	1	3	3	MIT	
+quadrature_weights_vandermonde	its page does not say MIT	1	7	7	other	
+quadrature_weights_vandermonde_2d	its page does not say MIT	1	9	9	other	
+quadrature_weights_vandermonde_2d_test	its page does not say MIT	1	4	4	other	
+quadrature_weights_vandermonde_test	its page does not say MIT	1	3	3	other	
+quadrilateral_witherden_rule	no Fortran file	0	0	0	MIT	
+quadrilateral_witherden_rule_test	a licence other than MIT	1	5	5	MIT	
+quality	another author named	1	53	53	MIT	
+quality_test	links quality: another author named	1	20	20	MIT	
+quaternions	kept	1	24	24	MIT	
+quaternions_test	kept	1	22	22	MIT	
+quotes	writing of other authors beside the code	1	9	9	MIT	
+quotes_test	no Fortran file	0	0	0	MIT	
+r83	its page does not say MIT	1	29	29	other	
+r83_np	its page does not say MIT	1	19	19	other	
+r83_np_test	its page does not say MIT	1	8	8	other	
+r83_test	its page does not say MIT	1	17	17	other	
+r83p	its page does not say MIT	1	25	25	other	
+r83p_test	its page does not say MIT	1	14	14	other	
+r83s	its page does not say MIT	1	25	25	other	
+r83s_test	its page does not say MIT	1	15	15	other	
+r83t	its page does not say MIT	1	19	19	other	
+r83t_test	its page does not say MIT	1	15	15	other	
+r83v	another author named	1	38	38	other	
+r83v_test	its page does not say MIT	1	24	24	other	
+r85	another author named	1	16	16	other	
+r85_test	its page does not say MIT	1	12	12	other	
+r8bb	another author named	1	26	26	other	
+r8bb_test	its page does not say MIT	1	16	16	other	
+r8blt	its page does not say MIT	1	19	19	other	
+r8blt_test	its page does not say MIT	1	13	13	other	
+r8bto	a version of another work	1	20	20	other	
+r8bto_test	its page does not say MIT	1	12	12	other	
+r8but	its page does not say MIT	1	18	18	other	
+r8but_test	its page does not say MIT	1	13	13	other	
+r8cb	its page does not say MIT	1	26	26	other	
+r8cb_test	its page does not say MIT	1	17	17	other	
+r8cbb	another author named	1	29	29	other	
+r8cbb_test	its page does not say MIT	1	16	16	other	
+r8ccs	its page does not say MIT	1	27	27	other	
+r8ccs_test	its page does not say MIT	1	18	18	other	
+r8ci	another author named	1	23	23	other	
+r8ci_test	its page does not say MIT	1	14	14	other	
+r8col	another author named	1	56	56	MIT	
+r8col_test	links r8col: another author named	1	24	24	MIT	
+r8gb	another author named	1	32	32	other	
+r8gb_test	its page does not say MIT	1	22	22	other	
+r8gd	its page does not say MIT	1	16	16	other	
+r8gd_test	its page does not say MIT	1	11	11	other	
+r8ge	another author named	1	48	48	MIT	
+r8ge_np	another author named	1	26	26	other	
+r8ge_np_test	its page does not say MIT	1	10	10	other	
+r8ge_test	links r8ge: another author named	1	47	47	MIT	
+r8lib	another author named	1	546	545	MIT	
+r8lib_test	links r8lib: another author named	1	320	320	MIT	
+r8lt	its page does not say MIT	1	22	22	other	
+r8lt_test	its page does not say MIT	1	16	16	other	
+r8ltt	its page does not say MIT	1	21	21	other	
+r8ltt_test	its page does not say MIT	1	16	16	other	
+r8ncf	its page does not say MIT	1	17	17	other	
+r8ncf_test	its page does not say MIT	1	11	11	other	
+r8pbl	its page does not say MIT	1	14	14	other	
+r8pbl_test	its page does not say MIT	1	10	10	other	
+r8pbu	another author named	1	26	26	other	
+r8pbu_test	its page does not say MIT	1	17	17	other	
+r8po	another author named	1	24	24	other	
+r8po_test	its page does not say MIT	1	17	17	other	
+r8poly	kept	1	47	47	MIT	
+r8poly_test	kept	1	45	45	MIT	
+r8pp	another author named	1	17	17	other	
+r8pp_test	its page does not say MIT	1	13	13	other	
+r8ri	its page does not say MIT	1	18	18	other	
+r8ri_test	its page does not say MIT	1	11	11	other	
+r8row	another author named	1	34	34	MIT	
+r8row_test	links r8row: another author named	1	26	26	MIT	
+r8sd	its page does not say MIT	1	17	17	other	
+r8sd_test	its page does not say MIT	1	13	13	other	
+r8sm	its page does not say MIT	1	23	23	other	
+r8sm_test	its page does not say MIT	1	13	13	other	
+r8sr	its page does not say MIT	1	14	14	other	
+r8sr_test	its page does not say MIT	1	11	11	other	
+r8ss	its page does not say MIT	1	18	18	other	
+r8ss_test	its page does not say MIT	1	10	10	other	
+r8st	its page does not say MIT	1	31	31	other	
+r8st_test	its page does not say MIT	1	18	18	other	
+r8sto	its page does not say MIT	1	17	17	other	
+r8sto_test	its page does not say MIT	1	13	13	other	
+r8to	a version of another work	1	17	17	other	
+r8to_test	its page does not say MIT	1	13	13	other	
+r8ut	its page does not say MIT	1	22	22	other	
+r8ut_test	its page does not say MIT	1	16	16	other	
+r8utp	its page does not say MIT	1	12	12	other	
+r8utp_test	its page does not say MIT	1	11	11	other	
+r8utt	its page does not say MIT	1	21	21	other	
+r8utt_test	its page does not say MIT	1	16	16	other	
+r8vm	its page does not say MIT	1	23	23	other	
+r8vm_test	its page does not say MIT	1	14	14	other	
+randlc	kept	1	2	2	MIT	
+randlc_test	kept	1	6	6	MIT	
+random_data	another author named	1	65	65	MIT	
+random_data_test	links random_data: another author named	1	31	31	MIT	
+random_mpi	kept	1	7	7	MIT	
+random_mpi_test	no Fortran file	0	0	0	MIT	
+random_openmp	kept	1	4	4	MIT	
+random_openmp_test	no Fortran file	0	0	0	MIT	
+random_sorted	another author named	1	8	8	MIT	
+random_sorted_test	links random_sorted: another author named	1	4	4	MIT	
+ranlib	another author named	1	33	32	MIT	
+ranlib_test	links ranlib: another author named	1	17	17	MIT	
+ranmap	a routine with no licence block	1	34	33	MIT	
+ranmap_test	no Fortran file	0	0	0	MIT	
+rbf_interp_1d	another author named	1	18	18	MIT	
+rbf_interp_1d_test	links r8lib: another author named	1	2	2	MIT	
+rbf_interp_2d	another author named	1	15	15	MIT	
+rbf_interp_2d_test	links r8lib: another author named	1	2	2	MIT	
+rbf_interp_nd	another author named	1	15	15	MIT	
+rbf_interp_nd_test	links r8lib: another author named	1	5	5	MIT	
+rcm	another author named	1	47	47	MIT	
+rcm_test	links rcm: another author named	1	13	13	MIT	
+reactor_simulation	another author named	1	10	10	MIT	
+reactor_simulation_test	no Fortran file	0	0	0	MIT	
+reformat	a licence other than MIT	1	10	10	MIT	
+reformat_test	no Fortran file	0	0	0	MIT	
+region	kept	1	23	23	MIT	
+region_test	kept	1	2	2	MIT	roi.png
+ring_mpi	kept	1	3	3	MIT	
+ring_mpi_test	no Fortran file	0	0	0	MIT	
+rk1	kept	1	1	1	MIT	
+rk1_implicit	kept	1	1	1	MIT	
+rk1_implicit_test	links fsolve: another author named	1	11	11	MIT	
+rk1_test	kept	1	7	7	MIT	rk1_humps_test.png
+rk2	kept	1	5	5	MIT	
+rk2_implicit	kept	1	1	1	MIT	
+rk2_implicit_test	links fsolve: another author named	1	14	14	MIT	
+rk2_test	kept	1	7	7	MIT	predator_prey_rk2.png stiff_rk2.png
+rk4	kept	1	4	4	MIT	
+rk4_test	kept	1	4	4	MIT	predator.png
+rkf45	another author named	1	3	3	MIT	
+rkf45_test	links rkf45: another author named	1	8	8	MIT	
+rnglib	another author named	1	29	29	MIT	
+rnglib_test	links rnglib: another author named	1	5	5	MIT	
+root_rc	another author named	1	5	5	MIT	
+root_rc_test	links root_rc: another author named	1	1	1	MIT	
+roots_rc	another author named	1	5	5	MIT	
+roots_rc_test	links roots_rc: another author named	1	1	1	MIT	
+row_echelon_integer	a version of another work	1	20	20	MIT	
+row_echelon_integer_test	links row_echelon_integer: a version of another work	1	19	19	MIT	
+rref2	another author named	1	6	6	MIT	
+rref2_test	links rref2: another author named	1	12	12	MIT	
+sandia_cubature	another author named	1	90	90	other	
+sandia_cubature_test	its page does not say MIT	1	13	13	other	
+sandia_cvt	another author named	1	32	32	other	
+sandia_cvt_test	another author named	1	2	2	other	
+sandia_rules	another author named	1	185	185	other	
+sandia_rules_test	its page does not say MIT	1	43	43	other	
+sandia_sgmgg	its page does not say MIT	1	15	15	other	
+sandia_sgmgg_test	its page does not say MIT	1	9	9	other	
+sandia_sparse	another author named	1	61	60	other	
+sandia_sparse_test	its page does not say MIT	1	6	6	other	
+satisfy_mpi	kept	1	4	4	MIT	
+satisfy_mpi_test	no Fortran file	0	0	0	MIT	
+satisfy_openmp	kept	1	4	4	MIT	
+satisfy_openmp_test	no Fortran file	0	0	0	MIT	
+schedule_openmp	kept	1	4	4	MIT	
+schedule_openmp_test	no Fortran file	0	0	0	MIT	
+sde	another author named	1	31	31	MIT	
+sde_test	links qr_solve: another author named	1	12	12	MIT	
+search_mpi	kept	1	4	4	MIT	
+search_mpi_test	no Fortran file	0	0	0	MIT	
+set_theory	kept	1	55	55	MIT	
+set_theory_test	kept	1	7	7	MIT	
+sftpack	kept	1	46	46	MIT	
+sftpack_test	kept	1	13	13	MIT	
+sgmga	a licence other than MIT	1	17	17	MIT	
+sgmga_test	a licence other than MIT	11	42	42	MIT	
+shallow_water_1d	kept	1	15	15	MIT	
+shallow_water_1d_test	no Fortran file	0	0	0	MIT	
+shepard_interp_1d	kept	1	2	2	MIT	
+shepard_interp_1d_test	links r8lib: another author named	1	4	4	MIT	
+shepard_interp_2d	kept	1	1	1	MIT	
+shepard_interp_2d_test	links r8lib: another author named	1	2	2	MIT	
+shepard_interp_nd	kept	1	1	1	MIT	
+shepard_interp_nd_test	links r8lib: another author named	1	4	4	MIT	
+sigmoid_derivative	kept	1	3	3	MIT	
+sigmoid_derivative_test	kept	1	8	8	MIT	sigmoid_derivative_0.png sigmoid_derivative_1.png sigmoid_derivative_2.png sigmoid_derivative_3.png
+simplex_coordinates	another author named	1	8	8	MIT	
+simplex_coordinates_test	links simplex_coordinates: another author named	1	3	3	MIT	
+simplex_gm_rule	another author named	1	19	19	MIT	
+simplex_gm_rule_test	links simplex_gm_rule: another author named	1	11	11	MIT	
+simplex_grid	another author named	1	14	14	MIT	
+simplex_grid_test	links simplex_grid: another author named	1	7	7	MIT	
+simplex_integrals	kept	1	6	6	MIT	
+simplex_integrals_test	kept	1	3	3	MIT	
+simplex_monte_carlo	kept	1	11	11	MIT	
+simplex_monte_carlo_test	kept	1	4	4	MIT	
+sine_gordon_exact	kept	1	2	2	MIT	
+sine_gordon_exact_test	kept	1	3	3	MIT	
+sine_transform	kept	1	5	5	MIT	
+sine_transform_test	kept	1	7	7	MIT	sine_transform_test03.png sine_transform_test04.png
+slap	another author named	1	122	1	MIT	
+slap_io	a routine with no licence block	1	18	17	MIT	
+slap_io_test	links slap_io: a routine with no licence block	1	5	5	MIT	
+slap_test	another author named	1	11	6	MIT	
+slatec	no licence block	1	1444	0	unsaid	
+slatec_test	a routine with no licence block	3	418	4	MIT	
+snakes_and_ladders_simulation	kept	1	4	4	MIT	
+sncndn	another author named	1	8	8	MIT	
+sncndn_test	links sncndn: another author named	1	4	4	MIT	
+sobol	another author named	1	15	15	MIT	
+sobol_test	links sobol: another author named	1	13	13	MIT	
+solve	kept	1	5	5	MIT	
+solve_test	kept	1	2	2	MIT	
+sort_rc	another author named	1	5	5	MIT	
+sort_rc_test	links sort_rc: another author named	1	3	3	MIT	
+spaeth	another author named	1	42	42	MIT	
+spaeth2	a version of another work	1	47	47	MIT	
+spaeth2_test	no Fortran file	0	0	0	MIT	
+spaeth_test	links spaeth: another author named	1	18	18	MIT	
+sparse_count	a licence other than MIT	1	15	15	MIT	
+sparse_count_test	a licence other than MIT	1	13	13	MIT	
+sparse_display	kept	1	4	4	MIT	
+sparse_display_test	kept	1	7	7	MIT	after.png before.png wathen_ge.png
+sparse_grid_cc	another author named	1	29	29	other	
+sparse_grid_cc_test	its page does not say MIT	1	8	8	other	
+sparse_grid_gl	another author named	1	22	22	other	
+sparse_grid_gl_test	its page does not say MIT	1	7	7	other	
+sparse_grid_hermite	another author named	1	42	42	other	
+sparse_grid_hermite_test	its page does not say MIT	1	8	8	other	
+sparse_grid_hw	another author named	1	54	54	MIT	
+sparse_grid_hw_test	another author named	1	24	24	MIT	
+sparse_grid_laguerre	another author named	1	23	22	other	
+sparse_grid_laguerre_test	its page does not say MIT	1	7	7	other	
+sparse_grid_mixed	its page does not say MIT	1	7	7	other	
+sparse_grid_mixed_test	its page does not say MIT	9	25	25	other	
+sparse_interp_nd	another author named	1	10	10	MIT	
+sparse_interp_nd_test	links r8lib: another author named	1	3	3	MIT	
+sparsekit	a licence other than MIT	1	127	2	MIT	
+sparsekit_test	no licence block	14	232	0	MIT	
+specfun	another author named	1	60	60	MIT	
+specfun_test	links specfun: another author named	1	24	24	MIT	
+special_functions	a licence other than MIT	1	166	166	other	
+special_functions_test	another author named	1	13	10	other	
+sphere_cubed_grid	kept	1	12	12	MIT	
+sphere_cubed_grid_test	kept	1	9	9	MIT	sphere_cubed_grid_lines.png sphere_cubed_grid_points.png
+sphere_cvt	links stripack: another author named	1	26	26	MIT	
+sphere_cvt_test	no Fortran file	0	0	0	MIT	
+sphere_delaunay	links stripack: another author named	1	14	14	MIT	
+sphere_delaunay_test	no Fortran file	0	0	0	MIT	
+sphere_design_rule	kept	1	31	31	MIT	
+sphere_design_rule_test	kept	1	4	4	MIT	sphere_design_rule_18.png
+sphere_exactness	another author named	1	19	19	MIT	
+sphere_exactness_test	no Fortran file	0	0	0	MIT	
+sphere_fibonacci_grid	kept	1	7	7	MIT	
+sphere_fibonacci_grid_test	kept	1	3	3	MIT	sphere_fibonacci_grid_n1000.png
+sphere_grid	kept	1	38	38	MIT	
+sphere_grid_test	a routine with no licence block	1	14	12	MIT	
+sphere_integrals	kept	1	7	7	MIT	
+sphere_integrals_test	kept	1	2	2	MIT	
+sphere_lebedev_rule	another author named	1	39	1	MIT	
+sphere_lebedev_rule_test	another author named	1	3	3	MIT	
+sphere_llq_grid	kept	1	10	10	MIT	
+sphere_llq_grid_test	kept	1	6	6	MIT	sphere_llq_grid.png
+sphere_llt_grid	kept	1	10	10	MIT	
+sphere_llt_grid_test	kept	1	6	6	MIT	sphere_llt_grid.png
+sphere_monte_carlo	kept	1	7	7	MIT	
+sphere_monte_carlo_test	kept	1	2	2	MIT	
+sphere_quad	kept	1	32	32	MIT	
+sphere_quad_test	kept	1	8	8	MIT	
+sphere_stereograph	kept	1	18	18	MIT	
+sphere_stereograph_test	kept	1	4	4	MIT	
+sphere_triangle_monte_carlo	its page does not say MIT	1	12	12	other	
+sphere_triangle_monte_carlo_test	its page does not say MIT	1	2	2	other	
+sphere_triangle_quad	its page does not say MIT	1	28	28	other	
+sphere_triangle_quad_test	its page does not say MIT	1	9	9	other	
+sphere_voronoi	links stripack: another author named	1	16	16	MIT	
+sphere_voronoi_test	no Fortran file	0	0	0	MIT	
+spiral_exact	kept	1	7	7	MIT	
+spiral_exact_test	kept	1	4	4	MIT	spiral.png
+spline	another author named	1	67	67	MIT	
+spline_test	a routine with no licence block	1	49	48	MIT	
+square_arbq_rule	a licence other than MIT	1	38	38	MIT	
+square_arbq_rule_test	a licence other than MIT	1	5	5	MIT	
+square_exactness	kept	1	5	5	MIT	
+square_exactness_test	kept	1	7	7	MIT	
+square_felippa_rule	another author named	1	16	16	MIT	
+square_felippa_rule_test	links square_felippa_rule: another author named	1	1	1	MIT	
+square_grid	kept	1	5	5	MIT	
+square_grid_test	kept	1	4	4	MIT	
+square_hex_grid	a routine with no licence block	1	18	17	other	
+square_hex_grid_test	its page does not say MIT	1	14	14	other	
+square_integrals	kept	1	10	10	MIT	
+square_integrals_test	kept	1	3	3	MIT	
+square_minimal_rule	a licence other than MIT	1	67	67	MIT	
+square_minimal_rule_test	a licence other than MIT	1	4	4	MIT	
+square_monte_carlo	kept	1	6	6	MIT	
+square_monte_carlo_test	kept	1	2	2	MIT	
+square_symq_rule	a licence other than MIT	1	29	29	MIT	
+square_symq_rule_test	a licence other than MIT	1	5	5	MIT	
+ss_gd_align	another author named	1	31	31	other	
+ss_gd_align_test	its page does not say MIT	1	13	13	other	
+ss_gg_align	another author named	1	40	40	other	
+ss_gg_align_test	its page does not say MIT	1	19	19	other	
+ss_lg_align	another author named	1	44	44	other	
+ss_lg_align_test	its page does not say MIT	1	23	23	other	
+ss_qg_align	another author named	1	44	44	other	
+ss_qg_align_test	its page does not say MIT	1	18	18	other	
+st_io	another author named	1	17	17	MIT	
+st_io_test	links st_io: another author named	1	4	4	MIT	
+st_to_ccs	another author named	1	31	31	MIT	
+st_to_ccs_test	links st_to_ccs: another author named	1	5	5	MIT	
+st_to_hb	another author named	1	7	7	MIT	
+st_to_hb_test	no Fortran file	0	0	0	MIT	
+starpac	a licence other than MIT	1	553	532	MIT	
+starpac_test	another author named	1	41	42	MIT	
+steam	another author named	1	33	33	MIT	
+steam_interact	a licence other than MIT	1	3	3	MIT	
+steam_interact_test	no Fortran file	0	0	0	MIT	
+steam_test	a licence other than MIT	1	13	13	other	
+stiff_ode	no Fortran file	0	0	0	MIT	
+stiff_ode_test	links stiff_ode: no Fortran file	1	5	5	MIT	
+stla_io	kept	1	19	19	MIT	
+stla_io_test	kept	1	6	6	MIT	
+stochastic_diffusion	a licence other than MIT	1	12	12	MIT	
+stochastic_diffusion_test	a licence other than MIT	1	6	6	MIT	
+stochastic_heat2d	a licence other than MIT	1	9	9	MIT	
+stochastic_heat2d_test	a licence other than MIT	1	6	6	MIT	
+stochastic_rk	a licence other than MIT	1	8	8	MIT	
+stochastic_rk_test	a licence other than MIT	1	5	5	MIT	
+stokes_2d_exact	kept	1	16	16	MIT	
+stokes_2d_exact_test	kept	1	10	10	MIT	stokes1.png stokes2.png stokes3.png
+string_pde	kept	1	5	5	MIT	
+string_pde_test	no Fortran file	0	0	0	MIT	
+stripack	another author named	1	39	4	MIT	
+stripack_bench	links stripack: another author named	1	3	3	MIT	
+stripack_bench_test	no Fortran file	0	0	0	MIT	
+stripack_delaunay	links stripack: another author named	1	15	15	MIT	
+stripack_delaunay_test	no Fortran file	0	0	0	MIT	
+stripack_test	links stripack: another author named	1	3	3	MIT	
+stripack_voronoi	links stripack: another author named	1	25	25	MIT	
+stripack_voronoi_test	no Fortran file	0	0	0	MIT	
+stroud_rule	another author named	1	269	267	MIT	
+stroud_rule_test	a routine with no licence block	1	104	103	MIT	
+subanagram	kept	1	10	10	MIT	
+subanagram_test	no Fortran file	0	0	0	MIT	
+subset	another author named	1	338	336	MIT	
+subset_sum_backtrack	kept	1	1	1	MIT	
+subset_sum_backtrack_test	kept	1	4	4	MIT	
+subset_sum_brute	its page does not say MIT	1	4	4	other	
+subset_sum_brute_test	its page does not say MIT	1	2	2	other	
+subset_sum_swap	kept	1	2	2	MIT	
+subset_sum_swap_test	kept	1	4	4	MIT	
+subset_test	links subset: another author named	1	297	298	MIT	
+svd_basis	kept	1	25	25	MIT	
+svd_basis_test	no Fortran file	0	0	0	MIT	
+svd_basis_weight	kept	1	23	23	MIT	
+svd_basis_weight_test	no Fortran file	0	0	0	MIT	
+svd_snowfall	another author named	1	29	29	MIT	
+svd_snowfall_test	links svd_snowfall: another author named	1	5	5	MIT	
+svd_test	kept	1	15	15	MIT	
+svd_truncated	kept	1	8	8	MIT	
+svd_truncated_test	no Fortran file	0	0	0	MIT	
+table_io	a routine with no licence block	1	45	44	MIT	
+table_io_test	links table_io: a routine with no licence block	1	7	7	MIT	
+table_quality	another author named	1	57	57	MIT	
+table_quality_test	no Fortran file	0	0	0	MIT	
+table_top	kept	1	44	44	MIT	
+table_top_test	no Fortran file	0	0	0	MIT	
+tec_io	kept	1	34	34	MIT	
+tec_io_test	kept	1	3	3	MIT	
+tec_to_fem	kept	1	28	28	MIT	
+tec_to_fem_test	no Fortran file	0	0	0	MIT	
+test_approx	kept	1	48	48	MIT	p01_data.png p02_data.png p03_data.png p04_data.png p05_data.png p06_data.png p07_data.png p08_data.png p09_data.png p10_data.png
+test_approx_test	links spline: another author named	1	14	14	MIT	
+test_con	another author named	1	214	214	MIT	
+test_con_test	links test_con: another author named	1	14	14	MIT	
+test_eigen	kept	1	22	22	MIT	
+test_eigen_test	kept	1	4	4	MIT	
+test_int	another author named	1	238	238	MIT	
+test_int_2d	another author named	1	36	36	MIT	
+test_int_2d_test	links test_int_2d: another author named	1	4	4	MIT	
+test_int_test	links test_int: another author named	1	8	8	MIT	
+test_interp	kept	1	37	37	MIT	p01_plot.png p02_plot.png p03_plot.png p04_plot.png p05_plot.png p06_plot.png p07_plot.png p08_plot.png
+test_interp_1d	kept	1	19	19	MIT	
+test_interp_1d_test	links r8lib: another author named	1	3	3	MIT	
+test_interp_2d	kept	1	76	76	MIT	
+test_interp_2d_test	links r8lib: another author named	1	3	3	MIT	
+test_interp_nd	another author named	1	36	35	MIT	
+test_interp_nd_test	links r8lib: another author named	1	5	5	MIT	
+test_interp_test	links r8lib: another author named	1	3	3	MIT	
+test_lls	kept	1	36	36	MIT	
+test_lls_test	links r8lib: another author named	1	2	2	MIT	
+test_matrix	another author named	1	1009	1008	MIT	
+test_matrix_exponential	kept	1	10	10	MIT	
+test_matrix_exponential_test	kept	1	8	8	MIT	
+test_matrix_test	links test_matrix: another author named	1	25	25	MIT	
+test_mesh	another author named	1	94	94	MIT	
+test_mesh_test	links test_mesh: another author named	1	6	6	MIT	
+test_min	kept	1	110	110	MIT	p01_f.png p02_f.png p03_f.png p04_f.png p05_f.png p06_f.png p07_f.png p08_f.png p09_f.png p10_f.png p11_f.png p12_f.png p13_f.png p14_f.png
+test_min_test	kept	1	7	7	MIT	
+test_nearest	kept	1	4	4	MIT	
+test_nearest_test	no Fortran file	0	0	0	MIT	
+test_nint	another author named	1	322	321	MIT	
+test_nint_test	links test_nint: another author named	1	7	7	MIT	
+test_nls	kept	1	143	143	MIT	
+test_nls_test	links minpack: a licence other than MIT	1	2	2	MIT	
+test_nonlin	kept	1	150	150	MIT	
+test_nonlin_test	kept	1	3	3	MIT	
+test_ode	another author named	1	400	400	MIT	
+test_ode_test	links test_ode: another author named	1	5	5	MIT	
+test_opt	kept	1	326	326	MIT	
+test_opt_con	kept	1	48	48	MIT	
+test_opt_con_test	kept	1	3	3	MIT	
+test_opt_test	kept	1	6	6	MIT	
+test_optimization	kept	1	57	57	MIT	
+test_optimization_test	kept	1	4	4	MIT	
+test_partial_digest	kept	1	15	15	MIT	
+test_partial_digest_test	kept	1	1	1	MIT	
+test_tet_mesh	kept	1	94	94	MIT	
+test_triangulation	kept	1	333	333	MIT	
+test_triangulation_test	kept	1	8	8	MIT	p01_boundary.png p01_points.png p02_boundary.png p02_points.png p03_boundary.png p03_points.png p04_boundary.png p04_points.png p05_boundary.png p05_points.png p06_boundary.png p06_boundary_nearest.png p06_points.png p07_boundary.png p07_boundary_nearest.png p07_points.png p08_boundary.png p08_boundary_nearest.png p08_hex_grid_points.png p08_points.png p09_boundary.png p09_boundary_nearest.png p09_points.png p10_boundary.png p10_points.png p11_boundary.png p11_points.png p12_boundary.png p12_points.png p13_boundary.png p13_points.png p14_boundary.png p14_points.png p15_boundary.png p15_points.png
+test_values	kept	1	311	311	MIT	
+test_values_test	kept	1	311	311	MIT	
+test_zero	kept	1	192	192	MIT	
+test_zero_test	kept	1	2	2	MIT	p01_fx.png p02_fx.png p03_fx.png p04_fx.png p05_fx.png p06_fx.png p07_fx.png p08_fx.png p09_fx.png p10_fx.png p11_fx.png p12_fx.png p13_fx.png p14_fx.png p15_fx.png p16_fx.png p17_fx.png p18_fx.png p19_fx.png
+tester	no Fortran file	0	0	0	other	
+tet_mesh	another author named	1	66	66	MIT	
+tet_mesh_boundary	another author named	1	30	30	MIT	
+tet_mesh_boundary_test	no Fortran file	0	0	0	MIT	
+tet_mesh_quad	kept	1	23	23	MIT	
+tet_mesh_quad_test	no Fortran file	0	0	0	MIT	
+tet_mesh_quality	another author named	1	48	48	MIT	
+tet_mesh_quality_test	no Fortran file	0	0	0	MIT	
+tet_mesh_test	links tet_mesh: another author named	1	8	8	MIT	
+tet_mesh_to_gmsh	kept	1	21	21	MIT	
+tet_mesh_to_gmsh_test	no Fortran file	0	0	0	MIT	
+tet_mesh_to_xml	kept	1	21	21	MIT	
+tet_mesh_to_xml_test	no Fortran file	0	0	0	MIT	
+tetrahedron	another author named	1	41	41	MIT	
+tetrahedron01_monte_carlo	kept	1	6	6	MIT	
+tetrahedron01_monte_carlo_test	kept	1	2	2	MIT	
+tetrahedron_arbq_rule	a licence other than MIT	1	29	29	MIT	
+tetrahedron_arbq_rule_test	a licence other than MIT	1	5	5	MIT	
+tetrahedron_exactness	another author named	1	21	21	MIT	
+tetrahedron_exactness_test	no Fortran file	0	0	0	MIT	
+tetrahedron_felippa_rule	another author named	1	15	15	MIT	
+tetrahedron_felippa_rule_test	links tetrahedron_felippa_rule: another author named	1	3	3	MIT	
+tetrahedron_grid	kept	1	8	8	MIT	
+tetrahedron_grid_test	kept	1	2	2	MIT	tetrahedron_grid_test01.png
+tetrahedron_integrals	kept	1	6	6	MIT	
+tetrahedron_integrals_test	kept	1	2	2	MIT	
+tetrahedron_jaskowiec_rule	another author named	1	29	29	MIT	
+tetrahedron_jaskowiec_rule_test	a licence other than MIT	1	6	6	MIT	
+tetrahedron_keast_rule	another author named	1	16	16	MIT	
+tetrahedron_keast_rule_test	links tetrahedron_keast_rule: another author named	1	9	9	MIT	
+tetrahedron_monte_carlo	kept	1	17	17	MIT	
+tetrahedron_monte_carlo_test	kept	1	10	10	MIT	
+tetrahedron_ncc_rule	kept	1	12	12	MIT	
+tetrahedron_ncc_rule_test	kept	1	8	8	MIT	
+tetrahedron_nco_rule	kept	1	12	12	MIT	
+tetrahedron_nco_rule_test	kept	1	8	8	MIT	
+tetrahedron_test	links tetrahedron: another author named	1	19	19	MIT	
+tetrahedron_witherden_rule	another author named	1	19	19	MIT	
+tetrahedron_witherden_rule_test	a licence other than MIT	1	6	6	MIT	
+three_body_ode	kept	1	3	3	MIT	
+three_body_ode_test	links rkf45: another author named	1	2	2	MIT	
+tiler_2d	a licence other than MIT	1	23	23	MIT	
+tiler_2d_test	no Fortran file	0	0	0	MIT	
+tiler_3d	kept	1	4	4	MIT	
+tiler_3d_test	no Fortran file	0	0	0	MIT	
+timer_test	kept	4	28	28	MIT	
+timestamp	kept	1	6	6	MIT	
+timestamp_test	kept	1	5	5	MIT	
+toeplitz	another author named	1	66	66	MIT	
+toeplitz_cholesky	kept	1	10	10	MIT	
+toeplitz_cholesky_test	kept	1	7	7	MIT	
+toeplitz_test	links toeplitz: another author named	1	6	6	MIT	
+toms097	an algorithm of a journal	1	3	3	MIT	
+toms097_test	an algorithm of a journal	1	3	3	MIT	
+toms112	an algorithm of a journal	1	3	3	MIT	
+toms112_test	an algorithm of a journal	1	2	2	MIT	
+toms178	an algorithm of a journal	1	3	1	MIT	
+toms178_test	no licence block	1	5	0	MIT	
+toms179	an algorithm of a journal	1	5	5	MIT	
+toms179_test	an algorithm of a journal	1	3	3	MIT	
+toms243	an algorithm of a journal	1	2	2	MIT	
+toms243_test	an algorithm of a journal	1	2	2	MIT	
+toms291	an algorithm of a journal	1	3	2	MIT	
+toms291_test	no licence block	1	2	0	MIT	
+toms419	an algorithm of a journal	1	14	14	MIT	
+toms419_test	an algorithm of a journal	1	11	11	MIT	
+toms443	an algorithm of a journal	1	4	2	MIT	
+toms443_test	an algorithm of a journal	1	3	3	MIT	
+toms446	an algorithm of a journal	1	11	11	MIT	
+toms446_test	an algorithm of a journal	1	9	9	MIT	
+toms453	an algorithm of a journal	1	2	1	MIT	
+toms453_test	no licence block	1	2	0	MIT	
+toms462	an algorithm of a journal	1	3	3	MIT	
+toms462_test	an algorithm of a journal	1	3	3	MIT	
+toms493	an algorithm of a journal	1	9	9	MIT	
+toms493_test	an algorithm of a journal	1	6	6	MIT	
+toms515	an algorithm of a journal	1	6	4	MIT	
+toms515_test	an algorithm of a journal	1	6	6	MIT	
+toms526	an algorithm of a journal	1	10	10	MIT	
+toms526_test	an algorithm of a journal	1	4	4	MIT	
+toms577	an algorithm of a journal	1	5	5	MIT	
+toms577_test	an algorithm of a journal	1	6	6	MIT	
+toms611	no licence block	1	34	0	MIT	
+toms611_test	no licence block	1	4	0	MIT	
+toms647	no licence block	1	9	0	MIT	
+toms647_test	no licence block	1	9	0	MIT	
+toms655	an algorithm of a journal	1	27	27	MIT	
+toms655_test	an algorithm of a journal	1	16	16	MIT	
+toms659	no licence block	1	3	0	MIT	
+toms659_test	an algorithm of a journal	1	2	1	MIT	
+toms660	no licence block	1	8	0	MIT	
+toms660_test	no licence block	1	2	0	MIT	
+toms661	no licence block	1	9	0	MIT	
+toms661_test	no licence block	1	1	0	MIT	
+toms672	an algorithm of a journal	1	17	17	MIT	
+toms672_test	an algorithm of a journal	1	13	13	MIT	
+toms708	an algorithm of a journal	1	34	7	MIT	
+toms708_test	an algorithm of a journal	1	8	1	MIT	
+toms715	an algorithm of a journal	1	39	1	MIT	
+toms715_test	an algorithm of a journal	1	20	1	MIT	
+toms726	an algorithm of a journal	1	23	1	MIT	
+toms726_test	an algorithm of a journal	1	8	3	MIT	
+toms738	an algorithm of a journal	5	55	2	MIT	
+toms743	an algorithm of a journal	1	5	5	MIT	
+toms743_test	an algorithm of a journal	1	4	4	MIT	
+toms757	an algorithm of a journal	1	76	1	MIT	
+toms757_test	no licence block	1	38	0	MIT	
+toms792	no licence block	1	3	0	MIT	
+toms792_test	an algorithm of a journal	1	2	1	MIT	
+toms886	an algorithm of a journal	1	10	10	MIT	
+toms886_test	a licence other than MIT	3	20	20	MIT	
+trapezoidal	kept	1	1	1	MIT	
+trapezoidal_test	links fsolve: another author named	1	11	11	MIT	
+treepack	another author named	1	42	42	MIT	
+treepack_test	links treepack: another author named	1	22	22	MIT	
+tri_surface_io	kept	1	28	28	MIT	
+tri_surface_io_test	kept	1	4	4	MIT	
+triangle	kept	1	36	36	MIT	
+triangle01_integrals	kept	1	7	7	MIT	
+triangle01_integrals_test	kept	1	2	2	MIT	
+triangle01_monte_carlo	kept	1	6	6	MIT	
+triangle01_monte_carlo_test	kept	1	2	2	MIT	
+triangle_analyze	links triangle_properties: not in the archive	1	12	12	MIT	
+triangle_analyze_test	no Fortran file	0	0	0	MIT	
+triangle_dunavant_rule	kept	1	12	12	MIT	
+triangle_dunavant_rule_test	kept	1	6	6	MIT	
+triangle_exactness	another author named	1	20	20	MIT	
+triangle_exactness_test	no Fortran file	0	0	0	MIT	
+triangle_fekete_rule	kept	1	15	15	MIT	
+triangle_fekete_rule_test	kept	1	7	7	MIT	fekete_rule_1.png fekete_rule_2.png fekete_rule_3.png fekete_rule_4.png fekete_rule_5.png fekete_rule_6.png fekete_rule_7.png
+triangle_felippa_rule	another author named	1	13	13	MIT	
+triangle_felippa_rule_test	links triangle_felippa_rule: another author named	1	3	3	MIT	
+triangle_grid	kept	1	2	2	MIT	
+triangle_grid_test	kept	1	2	2	MIT	triangle_grid_test01.png
+triangle_histogram	kept	1	16	16	MIT	
+triangle_histogram_test	no Fortran file	0	0	0	MIT	
+triangle_integrals	a licence other than MIT	1	19	19	MIT	
+triangle_integrals_test	links triangle_integrals: a licence other than MIT	1	19	19	MIT	
+triangle_interpolate	kept	1	5	5	MIT	
+triangle_interpolate_test	kept	1	2	2	MIT	
+triangle_io	kept	1	25	25	MIT	
+triangle_io_test	kept	1	5	5	MIT	
+triangle_lyness_rule	kept	1	12	12	MIT	
+triangle_lyness_rule_test	kept	1	7	7	MIT	
+triangle_monte_carlo	kept	1	16	16	MIT	
+triangle_monte_carlo_test	kept	1	10	10	MIT	
+triangle_ncc_rule	kept	1	12	12	MIT	
+triangle_ncc_rule_test	kept	1	6	6	MIT	
+triangle_nco_rule	kept	1	12	12	MIT	
+triangle_nco_rule_test	kept	1	6	6	MIT	
+triangle_svg	kept	1	7	7	MIT	
+triangle_svg_test	kept	1	2	2	MIT	
+triangle_symq_rule	a licence other than MIT	1	57	57	MIT	
+triangle_symq_rule_test	a licence other than MIT	1	5	5	MIT	
+triangle_test	kept	1	20	20	MIT	
+triangle_to_fem	kept	1	16	16	MIT	
+triangle_to_fem_test	no Fortran file	0	0	0	MIT	
+triangle_to_medit	its page does not say MIT	1	15	15	other	
+triangle_to_medit_test	no Fortran file	0	0	0	other	
+triangle_to_xml	kept	1	16	16	MIT	
+triangle_to_xml_test	no Fortran file	0	0	0	MIT	
+triangle_twb_rule	kept	1	8	8	MIT	
+triangle_twb_rule_test	kept	1	2	2	MIT	
+triangle_wandzura_rule	kept	1	15	15	MIT	
+triangle_wandzura_rule_test	kept	1	6	6	MIT	
+triangle_witherden_rule	no Fortran file	0	0	0	MIT	
+triangle_witherden_rule_test	a licence other than MIT	1	5	5	MIT	
+triangulation	another author named	1	116	115	MIT	
+triangulation_l2q	another author named	1	33	33	MIT	
+triangulation_l2q_test	no Fortran file	0	0	0	MIT	
+triangulation_mask	kept	1	25	25	MIT	
+triangulation_mask_test	kept	2	4	4	MIT	p15_elements.png p15_mask_elements.png p15_nodes.png small_elements.png small_mask_elements.png small_mask_nodes.png small_nodes.png
+triangulation_orient	kept	1	22	22	MIT	
+triangulation_orient_test	no Fortran file	0	0	0	MIT	
+triangulation_plot	kept	1	25	25	MIT	
+triangulation_plot_test	no Fortran file	0	0	0	MIT	
+triangulation_q2l	kept	1	18	18	MIT	
+triangulation_q2l_test	no Fortran file	0	0	0	MIT	
+triangulation_quad	kept	1	23	23	MIT	
+triangulation_quad_test	no Fortran file	0	0	0	MIT	
+triangulation_quality	kept	1	27	27	MIT	
+triangulation_quality_test	no Fortran file	0	0	0	MIT	
+triangulation_svg	kept	1	23	23	MIT	
+triangulation_svg_test	no Fortran file	0	0	0	MIT	
+triangulation_t3_to_t4	kept	1	24	24	MIT	
+triangulation_t3_to_t4_test	no Fortran file	0	0	0	MIT	
+triangulation_test	no Fortran file	0	0	0	MIT	
+triangulation_triangle_neighbors	another author named	1	27	27	MIT	
+triangulation_triangle_neighbors_test	no Fortran file	0	0	0	MIT	
+truncated_normal	another author named	1	59	59	MIT	
+truncated_normal_rule	a version of another work	1	31	31	MIT	
+truncated_normal_rule_test	no Fortran file	0	0	0	MIT	
+truncated_normal_test	links truncated_normal: another author named	1	46	46	MIT	
+tsp_brute	another author named	1	17	17	MIT	
+tsp_brute_test	no Fortran file	0	0	0	MIT	
+tsp_lau	no licence block	1	6	0	MIT	
+tsp_lau_test	links tsp_lau: no licence block	1	16	16	MIT	
+two_body_ode	kept	2	14	14	MIT	
+two_body_ode_test	no Fortran file	0	0	0	MIT	
+ubvec	kept	1	25	25	MIT	
+ubvec_test	kept	1	23	23	MIT	
+unicycle	another author named	1	26	26	MIT	
+unicycle_test	links unicycle: another author named	1	11	11	MIT	
+uniform	kept	1	47	47	MIT	
+uniform_test	kept	1	25	25	MIT	
+van_der_corput	kept	1	6	6	MIT	
+van_der_corput_test	kept	1	5	5	MIT	
+vandermonde	kept	1	11	11	MIT	
+vandermonde_approx_1d	kept	1	2	2	MIT	
+vandermonde_approx_1d_test	links qr_solve: another author named	1	4	4	MIT	
+vandermonde_approx_2d	kept	1	3	3	MIT	
+vandermonde_approx_2d_test	links qr_solve: another author named	1	3	3	MIT	
+vandermonde_interp_1d	kept	1	3	3	MIT	
+vandermonde_interp_1d_test	links condition: another author named	1	7	7	MIT	
+vandermonde_interp_2d	kept	1	2	2	MIT	
+vandermonde_interp_2d_test	links qr_solve: another author named	1	3	3	MIT	
+vandermonde_test	kept	1	7	7	MIT	
+vtk_io	kept	1	4	4	MIT	
+vtk_io_test	kept	1	3	3	MIT	
+walker_sample	another author named	1	19	19	MIT	
+walker_sample_test	links walker_sample: another author named	1	1	1	MIT	
+walsh_transform	another author named	1	10	10	MIT	
+walsh_transform_test	links walsh_transform: another author named	1	6	6	MIT	
+wathen	another author named	1	25	25	MIT	
+wathen_test	links wathen: another author named	1	11	11	MIT	
+wave_mpi	kept	1	6	6	MIT	
+wave_mpi_test	no Fortran file	0	0	0	MIT	
+wavelet	kept	1	42	42	MIT	
+wavelet_test	a routine with no licence block	1	13	12	MIT	
+wedge_exactness	another author named	1	20	20	MIT	
+wedge_exactness_test	no Fortran file	0	0	0	MIT	
+wedge_felippa_rule	another author named	1	21	21	MIT	
+wedge_felippa_rule_test	links wedge_felippa_rule: another author named	1	4	4	MIT	
+wedge_grid	kept	1	6	6	MIT	
+wedge_grid_test	kept	1	3	3	MIT	wedge.png
+wedge_integrals	kept	1	7	7	MIT	
+wedge_integrals_test	kept	1	2	2	MIT	
+wedge_monte_carlo	kept	1	5	5	MIT	
+wedge_monte_carlo_test	kept	1	2	2	MIT	
+weekday	kept	1	20	20	MIT	
+weekday_test	kept	1	1	1	MIT	
+wordsnake	a routine with no licence block	1	23	22	MIT	
+wordsnake_test	links wordsnake: a routine with no licence block	1	2	2	MIT	
+wtime	kept	1	1	1	MIT	
+wtime_test	kept	1	7	7	MIT	
+xerror	another author named	1	25	23	MIT	
+xerror_test	links xerror: another author named	1	4	4	MIT	
+xy_io	kept	1	37	37	MIT	
+xy_io_test	kept	1	8	8	MIT	
+xyz_io	kept	1	39	39	MIT	
+xyz_io_test	kept	1	8	8	MIT	
+xyz_to_pdb	kept	1	11	11	MIT	
+xyz_to_pdb_test	no Fortran file	0	0	0	MIT	
+zero	another author named	1	1	1	MIT	
+zero_brent	another author named	1	1	1	MIT	
+zero_brent_test	a routine with no licence block	1	8	7	MIT	
+zero_chandrupatla	another author named	1	1	1	MIT	
+zero_chandrupatla_test	a routine with no licence block	1	12	3	MIT	
+zero_itp	kept	1	2	2	MIT	
+zero_itp_test	a routine with no licence block	1	9	8	MIT	
+zero_laguerre	kept	1	1	1	MIT	
+zero_laguerre_test	kept	1	6	6	MIT	
+zero_muller	kept	1	1	1	MIT	
+zero_muller_test	kept	1	8	8	MIT	
+zero_rc	kept	1	1	1	MIT	
+zero_rc_test	a routine with no licence block	1	8	7	MIT	
+zero_test	a routine with no licence block	1	8	7	MIT	
+ziggurat	another author named	1	7	7	MIT	
+ziggurat_openmp	another author named	1	12	12	MIT	
+ziggurat_openmp_test	no Fortran file	0	0	0	MIT	
+ziggurat_test	links ziggurat: another author named	1	9	9	MIT	
+zoomin	kept	1	63	63	MIT	
+zoomin_test	kept	1	6	6	MIT	
