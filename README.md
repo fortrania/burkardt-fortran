@@ -90,6 +90,28 @@ links, as `/$HOME/lib/LIBRARY.o` or `-lLIBRARY`; each is the directory
 - `MANIFEST.tsv`, `SELECTION.tsv`, `SOURCE` and `CORRECTED.tsv`, which the
   script wrote.
 
+## Patches kept elsewhere
+
+Nothing here is patched: the files are as the section before this says.
+Where a program is run as a test, though, a change or two can be wanted
+that is no correction of a fault, and those who run this copy keep theirs
+as patches of their own, to apply to a copy of a program before it is
+built.
+
+- **The patches of the project this copy was made for** are in
+  <https://github.com/fortrania/dc-fortrania/tree/main/tools/corpus/patches/burkardt-fortran>,
+  each a unified diff against this repository's layout, with its reason in
+  its first lines.
+- **What they do**: most put a seed for the random numbers before a test
+  program's first statement. Many tests here draw random numbers and
+  never put a seed, so that no two runs of one print the same, under any
+  compiler; with a seed put, a run can be compared with another. One
+  takes out of a library a call that seeds anew from the system.
+- **They are offered under the MIT license**, as the files they change
+  are, so that a file with a patch applied is under one license.
+- **To apply one**, from the root of a copy of this repository:
+  `git apply -p1 <the patch>`.
+
 ## A faithful copy, with no warranty
 
 - **Everything here but the files named under *What was added* is a copy of
