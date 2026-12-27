@@ -92,7 +92,8 @@ links, as `/$HOME/lib/LIBRARY.o` or `-lLIBRARY`; each is the directory
 
 ## Patches kept elsewhere
 
-Nothing here is patched: the files are as the section before this says.
+Nothing here is patched: every file is as it was published, or as a
+correction named above left it.
 Where a program is run as a test, though, a change or two can be wanted
 that is no correction of a fault, and those who run this copy keep theirs
 as patches of their own, to apply to a copy of a program before it is
